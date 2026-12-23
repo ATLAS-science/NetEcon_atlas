@@ -1,0 +1,16 @@
+# NetEcon 2010 (5th NetEcon), held with OSDI 2010
+# source: https://doi.org/10.1145/1879082; https://dblp.org/rec/conf/osdi/DandekarGGP10.html; https://dblp.org/rec/conf/osdi/TranLS10.html; https://dblp.org/rec/conf/osdi/ParkS10.html; https://dblp.org/rec/conf/osdi/LodhiD10.html; https://dblp.org/rec/conf/osdi/VakiliPK10.html; https://dblp.org/rec/conf/osdi/LaskowskiC10.html; https://dblp.org/rec/conf/osdi/LondonoBL10.html; https://dblp.org/rec/conf/osdi/KhanG10.html; https://dblp.org/rec/conf/osdi/Ren10.html; https://dblp.org/rec/conf/osdi/LiuC10.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Mike Dahlin {Mike Dahlin Dblpdxmdahlin} [organizer]; Milan Vojnovic {Milan Vojnovic Dblpaaxbibf} [organizer]
+@session Papers | 
+Liquidity in credit networks: a little trust goes a long way | Pranav Dandekar {Pranav Dandekar Dblphbxidbf}; Ashish Goel {Ashish Goel Dblpgxashishgoel}; Ramesh Govindan {Ramesh Govindan Dblpgxrameshgovindan}; Ian Post {Ian Post Dblpefxhcfe}
+Collusion-resilient credit-based reputations for peer-to-peer content distribution | Dinh Nguyen Tran {Dinh Nguyen Tran Dblpfaxcead}; Jinyang Li {Jinyang Li Dblphjxfhcyb}; Lakshminarayanan Subramanian {Lakshminarayanan Subramanian Dblpifxfeab}
+Content pricing in peer-to-peer networks | Jaeok Park {Jaeok Park Dblpcaxgaej}; Mihaela van der Schaar {Mihaela van der Schaar Dblpsxmihaelavanderschaar}
+A network formation model for internet transit relations | Aemen Lodhi {Aemen Lodhi Dblpbdxbbded}; Constantine Dovrolis {Constantine Dovrolis Dblpdxconstantinosdovrolis}
+A decision-analytic approach for P2P cooperation policy setting | Golnaz Vakili {Golnaz Vakili Dblpidxhhbe}; Thanasis G. Papaioannou {Thanasis G. Papaioannou Dblpiaxfa}; Siavash Khorsandi {Siavash Khorsandi Dblphexeidg}
+Innovations and upgrades in virtualized network architectures | Paul Laskowski {Paul Laskowski Dblpibxegac}; John Chuang {John Chuang Dblpcxjohnchuang}
+Trade & Cap: a customer-managed, market-based system for trading bandwidth allowances at a shared link | Jorge Londoño {Jorge Londoño Dblphfxcfhd}; Azer Bestavros {Azer Bestavros Dblpbxabestavros}; Nikolaos Laoutaris {Nikolaos Laoutaris Dblpaexfdcg}
+Tiered incentives for integrity based queuing | Fariba Khan {Fariba Khan Dblpgixfhdg}; Carl A. Gunter {Carl A. Gunter Dblpgxcarlagunter}
+Subscription dynamics and competition in communications markets | Shaolei Ren {Shaolei Ren Dblpgaxefei}
+Mathematical modeling of competition in sponsored search market | Jerry Liu {Jerry Liu Dblpdfxihe}; Dah Ming Chiu {Dah-Ming Chiu Dblpcexegad}

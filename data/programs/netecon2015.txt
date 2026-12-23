@@ -1,0 +1,21 @@
+# NetEcon 2015 (10th NetEcon), held with SIGMETRICS 2015
+# source: https://www.sigmetrics.org/sigmetrics2015/workshops.shtml; https://dblp.org/rec/journals/sigmetrics/MailleT15.html; https://dblp.org/rec/journals/sigmetrics/AhujaZS15.html; https://dblp.org/rec/journals/sigmetrics/LuoSHW15.html; https://dblp.org/rec/journals/sigmetrics/AcemogluMMO15.html; https://dblp.org/rec/journals/sigmetrics/RamachandranC15.html; https://dblp.org/rec/journals/sigmetrics/AfrasiabiG15.html; https://dblp.org/rec/journals/sigmetrics/MeirP15.html; https://dblp.org/rec/journals/sigmetrics/FeldmanF15.html; https://dblp.org/rec/journals/sigmetrics/TouatiACAK15a.html; https://dblp.org/rec/journals/sigmetrics/KilciogluM15.html; https://dblp.org/rec/journals/sigmetrics/KulkarniM15.html; https://dblp.org/rec/journals/sigmetrics/TavafoghiT15.html; https://dblp.org/rec/journals/sigmetrics/SimhonS15.html; https://dblp.org/rec/journals/sigmetrics/CeppiK15.html; https://dblp.org/rec/journals/sigmetrics/BenjaafarKL15.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Patrick Loiseau {Patrick Loiseau Dblpbaxhagc} [organizer]; Aaron Roth {Aaron Roth Dblpeejxgjaj} [organizer]; Adam Wierman {Adam Wierman Dblpfgxeeeh} [organizer]
+@session Papers | 
+Impact of Content Delivery Networks on Service and Content Innovation | Patrick Maillé {Patrick Maillé Dblpeexegid}; Bruno Tuffin {Bruno Tuffin Dblptxbrunotuffin}
+The Population Dynamics of Websites: [Extended Abstract] | Kartik Ahuja {Kartik Ahuja Dblpbfexdgbj}; Simpson Zhang {Simpson Zhang Dblpbdfxgadc}; Mihaela van der Schaar {Mihaela van der Schaar Dblpsxmihaelavanderschaar}
+Parametric Prediction from Parametric Agents? | Yuan Luo {Yuan Luo Dblpjaxgjfjyf}; Nihar B. Shah {Nihar B. Shah Dblphexhbbd}; Jianwei Huang {Jianwei Huang Dblphhxgcdyb}; Jean C. Walrand {Jean C. Walrand Dblpwxjeancwalrand}
+Privacy-Constrained Network Formation | Daron Acemoglu {Daron Acemoglu Dblpcaxde}; Ali Makhdoumi {Ali Makhdoumi Dblpbddxiffe}; Azarakhsh Malekian {Azarakhsh Malekian Dblpgexcbca}; Asuman E. Ozdaglar {Asuman E. Ozdaglar Dblpdfxcihf}
+The Network Effect of Privacy Choices | Arthi Ramachandran {Arthi Ramachandran Dblpcgxbahih}; Augustin Chaintreau {Augustin Chaintreau Dblpejxffdc}
+Choice-based Pricing for User-Provided Connectivity? | Mohammad Hadi Afrasiabi {Mohammad Hadi Afrasiabi Dblpbjxbacha}; Roch Guérin {Roch Guérin Dblpbfxhef}
+Playing the Wrong Game: Smoothness Bounds for Congestion Games with Behavioral Biases | Reshef Meir {Reshef Meir Dblpcexfigf}; David C. Parkes {David C. Parkes Dblppxdavidcparkes}
+Convergence to Strong Equilibrium in Network Design Games | Michal Feldman {Michal Feldman Dblpedxbege}; Ophir Friedler {Ophir Friedler Dblpbeexegde}
+Core Stable Algorithms for Coalition Games with Complementarities and Peer Effects | Mikael Touati {Mikael Touati Dblpbgixafdc}; Rachid El Azouzi {Rachid El Azouzi Dblphbxedga}; Marceau Coupechoux {Marceau Coupechoux Dblphjxfgdd}; Eitan Altman {Eitan Altman Dblpaxeitanaltman}; Jean-Marc Kelif {Jean-Marc Kelif Dblpbjxgcde}
+Revenue Maximization for Cloud Computing Services | Cinar Kilcioglu {Cinar Kilcioglu Dblpbhcxahid}; Costis Maglaras {Costis Maglaras Dblpjcxeaha}
+Dynamic Coordination Mechanisms: [Extended Abstract] | Janardhan Kulkarni {Janardhan Kulkarni Dblpfexbjhi}; Vahab S. Mirrokni {Vahab S. Mirrokni Dblpmxvahabsmirrokni}
+Sequential Contracts for Uncertain Electricity Resources | Hamidreza Tavafoghi {Hamidreza Tavafoghi Dblpbeaxhecg}; Demosthenis Teneketzis {Demosthenis Teneketzis Dblpeaxbejg}
+On the Impact of Sharing Information in Advance Reservation Systems | Eran Simhon {Eran Simhon Dblpbefxdbig}; David Starobinski {David Starobinski Dblpgcxdabh}
+Personalized Payments for Storage-as-a-Service | Sofia Ceppi {Sofia Ceppi Dblpiixheji}; Ian A. Kash {Ian A. Kash Dblpjjxgid}
+Modeling and Analysis of Collaborative Consumption in Peer-to-Peer Car Sharing | Saif Benjaafar {Saif Benjaafar Dblpadxiae}; Guangwen Kong {Guangwen Kong Dblpbcixbbbc}; Xiang Li {Xiang Li Dblpeaxbejb}

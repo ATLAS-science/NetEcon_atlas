@@ -1,0 +1,257 @@
+edition,year,kind,title,people,session,track,programme
+1,2005,session,Organizers,,,,netecon2005.txt
+1,2005,talk,Organizing committee,Eric J. Friedman (organizer); Emin Gün Sirer (organizer),Organizers,,netecon2005.txt
+1,2005,session,Papers,,,,netecon2005.txt
+1,2005,paper,Self-recharging virtual currency,David Irwin; Jeffrey S. Chase; Laura E. Grit; Aydan R. Yumerefendi,Papers,,netecon2005.txt
+1,2005,paper,Addressing strategic behavior in a deployed microeconomic resource allocator,Chaki Ng; Philip Buonadonna; Brent N. Chun; Alex C. Snoeren; Amin Vahdat,Papers,,netecon2005.txt
+1,2005,paper,An asynchronous and secure ascending peer-to-peer auction,Daniel Rolli; Michael Conrad; Dirk Neumann; Christoph Sorge,Papers,,netecon2005.txt
+1,2005,paper,Influences on cooperation in BitTorrent communities,Nazareno Andrade; Miranda Mowbray; Aliandro Lima; Gustavo Wagner; Matei Ripeanu,Papers,,netecon2005.txt
+1,2005,paper,Incentives in BitTorrent induce free riding,Seung Jun; Mustaque Ahamad,Papers,,netecon2005.txt
+1,2005,paper,A new mechanism for the free-rider problem,Sujay Sanghavi; Bruce E. Hajek,Papers,,netecon2005.txt
+1,2005,paper,Sybilproof reputation mechanisms,Alice Cheng; Eric Friedman,Papers,,netecon2005.txt
+1,2005,paper,Avoiding ballot stuffing in eBay-like reputation systems,Rajat Bhattacharjee; Ashish Goel,Papers,,netecon2005.txt
+1,2005,paper,Fighting peer-to-peer SPAM and decoys with object reputation,Kevin Walsh; Emin Gün Sirer,Papers,,netecon2005.txt
+1,2005,paper,Reputation-based pricing of P2P services,Radu Jurca; Boi Faltings,Papers,,netecon2005.txt
+1,2005,paper,Reputation premiums in electronic peer-to-peer markets: analyzing textual feedback and network structure,Anindya Ghose; Panagiotis G. Ipeirotis; Arun Sundararajan,Papers,,netecon2005.txt
+2,2006,session,Organizers,,,,netecon2006.txt
+2,2006,talk,Organizing committee,Jeffrey S. Chase (organizer); Nick Feamster (organizer); Tim Roughgarden (organizer),Organizers,,netecon2006.txt
+2,2006,session,Programme,,,,netecon2006.txt
+2,2006,paper,Assessing the Assumptions Underlying Mechanism Design for the Internet,Steven Bauer; Peyman Faratin; Robert Beverly,Programme,,netecon2006.txt
+2,2006,paper,Punishment in Selfish Wireless Networks: A Game Theoretic Analysis,Dave Levin,Programme,,netecon2006.txt
+2,2006,paper,Why Share in Peer-to-Peer Networks?,Lian Jian; Jeffrey K. MacKie-Mason,Programme,,netecon2006.txt
+2,2006,paper,Peer-to-Peer Filesharing and the Market for Digital Information Goods,Ramon Casadesus-Masanell; Andres Hervas-Drane,Programme,,netecon2006.txt
+2,2006,paper,Improving Robustness of Peer-to-Peer Streaming with Incentives,Vinay S. Pai; Alexander E. Mohr,Programme,,netecon2006.txt
+2,2006,paper,Dandelion: Secure Cooperative Content Distribution with Robust Incentives,Michael Sirivianos; Xiaowei Yang; Stanislaw Jarecki,Programme,,netecon2006.txt
+2,2006,paper,"Rational Secret Sharing, Revisited: ""I'll Tell You if You'll Tell Me""",S. Dov Gordon; Jonathan Katz,Programme,,netecon2006.txt
+2,2006,paper,Path Auction Games When an Agent Can Own Multiple Edges,Ye Du; Rahul Sami; Yaoyun Shi,Programme,,netecon2006.txt
+2,2006,paper,Bootstrapping the Long Tail in Peer to Peer Systems,Bernardo A. Huberman; Fang Wu,Programme,,netecon2006.txt
+2,2006,paper,Incentive Based Ranking Mechanisms,Rajat Bhattacharjee; Ashish Goel,Programme,,netecon2006.txt
+2,2006,paper,Havelaar: A Robust and Efficient Reputation System for Active Peer-to-Peer Systems,Dominik Grolimund; Luzius Meisser; Stefan Schmid; Roger Wattenhofer,Programme,,netecon2006.txt
+2,2006,paper,Manipulability of PageRank under Sybil Strategies,Alice Cheng; Eric J. Friedman,Programme,,netecon2006.txt
+3,2007,session,Organizers,,,,netecon2007.txt
+3,2007,talk,Organizing committee,Daniel Grosu (organizer); Ratul Mahajan (organizer); Rahul Sami (organizer),Organizers,,netecon2007.txt
+3,2007,session,Programme,,,,netecon2007.txt
+3,2007,paper,An Economically Principled Generative Model of AS Graph Connectivity,Jacomo Corbo; Shaili Jain; Michael Mitzenmacher; David C. Parkes,Programme,,netecon2007.txt
+3,2007,paper,Economics of Overlay Networks: An Industrial Organization Perspective on Network Economics,Peyman Faratin,Programme,,netecon2007.txt
+3,2007,paper,A Pluralist Approach to Interdomain Communication Security,Ioannis C. Avramopoulos; Jennifer Rexford,Programme,,netecon2007.txt
+3,2007,paper,On the Impact of P2P Incentive Mechanisms on User Behavior,Manaf Zghaibeh; Kostas G. Anagnostakis,Programme,,netecon2007.txt
+3,2007,paper,BitStore: An Incentive-Compatible Solution for Blocked Downloads in BitTorrent,Anirudh Ramachandran; Atish Das Sarma; Nick Feamster,Programme,,netecon2007.txt
+3,2007,paper,Boycotting and Extorting Nodes in an Internetwork,Dave Levin; Adam Bender; Cristian Lumezanu; Neil Spring; Bobby Bhattacharjee,Programme,,netecon2007.txt
+3,2007,paper,Automated Design of Near Optimal Auctions for Real Life,Yuri Rabinovich; Amir Ronen,Programme,,netecon2007.txt
+3,2007,paper,Truthful Polynomial Time Optimal Welfare Keyword Auctions with Budget Constraints,Elan Pavlov,Programme,,netecon2007.txt
+3,2007,paper,A Decentralized Auction Framework to Promote Efficient Resource Allocation in Open Computational Grids,Laura Kang; David C. Parkes,Programme,,netecon2007.txt
+3,2007,paper,Efficient Topologies in Network Routing Games,Amir Epstein; Michal Feldman; Yishay Mansour,Programme,,netecon2007.txt
+4,2008,session,Organizers,,,,netecon2008.txt
+4,2008,talk,Organizing committee,Joan Feigenbaum (organizer); Yang Richard Yang (organizer),Organizers,,netecon2008.txt
+4,2008,session,Papers,,,,netecon2008.txt
+4,2008,paper,"User-directed routing: from theory, towards practice",Paul Laskowski; Benjamin Johnson; John Chuang,Papers,,netecon2008.txt
+4,2008,paper,Cooperative content distribution and traffic engineering,Wenjie Jiang; Rui Zhang-Shen; Jennifer Rexford; Mung Chiang,Papers,,netecon2008.txt
+4,2008,paper,Can ISPs be profitable without violating “network neutrality”?,Amogh Dhamdhere; Constantine Dovrolis,Papers,,netecon2008.txt
+4,2008,paper,"Auction, but don't block",Xiaowei Yang,Papers,,netecon2008.txt
+4,2008,paper,A local mean field analysis of security investments in networks,Marc Lelarge; Jean Bolot,Papers,,netecon2008.txt
+4,2008,paper,Efficiency of selfish investments in network security,Libin Jiang; Venkat Anantharam; Jean C. Walrand,Papers,,netecon2008.txt
+4,2008,paper,SpySaver: using incentives to address spyware,Stefan Saroiu; Alec Wolman,Papers,,netecon2008.txt
+4,2008,paper,Using insurance to increase internet security,Svetlana Radosavac; James Kempf; Ulas C. Kozat,Papers,,netecon2008.txt
+4,2008,paper,Dynamics of competition between incumbent and emerging network technologies,Youngmi Jin; Soumya Sen; Roch Guérin; Kartik Hosanagar; Zhi-Li Zhang,Papers,,netecon2008.txt
+4,2008,paper,Pricing internet access for disloyal users: a game-theoretic analysis,Gergely Biczók; Sándor Kardos; Tuan Anh Trinh,Papers,,netecon2008.txt
+4,2008,paper,Interconnecting eyeballs to content: a shapley value perspective on isp peering and settlement,Richard T. B. Ma; Dah-Ming Chiu; John C. S. Lui; Vishal Misra; Dan Rubenstein,Papers,,netecon2008.txt
+4,2008,paper,Trading potatoes in distributed multi-tier routing systems,Yuval Shavitt; Yaron Singer,Papers,,netecon2008.txt
+4,2008,paper,Handling interdependent values in an auction mechanism for bandwidth allocation in tactical data networks,Mark Klein; Gabriel A. Moreno; David C. Parkes; Daniel Plakosh; Sven Seuken; Kurt C. Wallnau,Papers,,netecon2008.txt
+4,2008,paper,Reputation markets,Xiang Yan; Benjamin Van Roy,Papers,,netecon2008.txt
+4,2008,paper,Incentivizing outsourced computation,Mira Belenkiy; Melissa Chase; C. Christopher Erway; John Jannotti; Alptekin Küpçü; Anna Lysyanskaya,Papers,,netecon2008.txt
+4,2008,paper,Motivating participation in internet routing overlays,Dave Levin; Randolph Baden; Cristian Lumezanu; Neil Spring; Bobby Bhattacharjee,Papers,,netecon2008.txt
+4,2008,paper,Mathematical modeling of incentive policies in p2p systems,Bridge Qiao Zhao; John C. S. Lui; Dah-Ming Chiu,Papers,,netecon2008.txt
+4,2008,paper,Optimal pricing strategy for wireless social community networks,Amin Mazloumian; Mohammad Hossein Manshaei; Márk Félegyházi; Jean-Pierre Hubaux,Papers,,netecon2008.txt
+5,2009,session,Organizers,,,,netecon2009.txt
+5,2009,talk,Organizing committee,Bobby Bhattacharjee (organizer); Ramesh Johari (organizer),Organizers,,netecon2009.txt
+5,2009,session,Programme,,,,netecon2009.txt
+5,2009,paper,An Incentive Mechanism for Decongesting the Roads: A Pilot Program in Bangalore,Deepak Merugu; Balaji S. Prabhakar; N. S. Rama,Programme,,netecon2009.txt
+5,2009,paper,An Axiomatic Approach to Fairness,Tian Lan; David Kao; Mung Chiang; Ashutosh Sabharwal,Programme,,netecon2009.txt
+5,2009,paper,Competitive Routing over Time,Martin Hoefer; Vahab S. Mirrokni; Heiko Röglin; Shang-Hua Teng,Programme,,netecon2009.txt
+5,2009,paper,"Competition, Market Coverage, and Quality Choice in Interconnected Platforms",Paul Njoroge; Asuman E. Ozdaglar; Nicolás E. Stier Moses; Gabriel Y. Weintraub,Programme,,netecon2009.txt
+5,2009,paper,Sticky Content and the Structure of the Commercial Web,Scott Duke Kominers,Programme,,netecon2009.txt
+5,2009,paper,On the Rise and Fall of ISPs,Ashlesh Sharma; Nathan Silberman; Lakshminarayanan Subramanian; Nicholas Economides,Programme,,netecon2009.txt
+5,2009,paper,Discovering Digital Content in the Age of Peer-to-Peer,Paul Laskowski; Jeff Ubois; David Marvit; John Chuang,Programme,,netecon2009.txt
+5,2009,paper,Market Design & Analysis for a P2P Backup System,Sven Seuken; Denis Charles; Max Chickering; Sidd Puri,Programme,,netecon2009.txt
+5,2009,paper,"Crowdsourcing, Attention and Productivity",Bernardo A. Huberman; Daniel M. Romero; Fang Wu,Programme,,netecon2009.txt
+5,2009,paper,Stay or Go? Participation in Under-Provisioned Video Streams,Dave Levin; Daniel Malter; Neil Spring; Bobby Bhattacharjee,Programme,,netecon2009.txt
+5,2009,paper,Mathematical Modeling of Advertisement and Influence Spread in Social Networks,Bridge Qiao Zhao; Y. K. Li; John C. S. Lui; Dah-Ming Chiu,Programme,,netecon2009.txt
+5,2009,paper,Social Influence and Evolution of Market Share,Simla Ceyhan; Mohammad Mousavi; Amin Saberi,Programme,,netecon2009.txt
+5,2009,paper,Dynamic Online-Advertising Auctions as Stochastic Scheduling,Ishai Menache; Asuman E. Ozdaglar; R. Srikant; Daron Acemoglu,Programme,,netecon2009.txt
+6,2010,session,Organizers,,,,netecon2010.txt
+6,2010,talk,Organizing committee,Mike Dahlin (organizer); Milan Vojnovic (organizer),Organizers,,netecon2010.txt
+6,2010,session,Papers,,,,netecon2010.txt
+6,2010,paper,Liquidity in credit networks: a little trust goes a long way,Pranav Dandekar; Ashish Goel; Ramesh Govindan; Ian Post,Papers,,netecon2010.txt
+6,2010,paper,Collusion-resilient credit-based reputations for peer-to-peer content distribution,Dinh Nguyen Tran; Jinyang Li; Lakshminarayanan Subramanian,Papers,,netecon2010.txt
+6,2010,paper,Content pricing in peer-to-peer networks,Jaeok Park; Mihaela van der Schaar,Papers,,netecon2010.txt
+6,2010,paper,A network formation model for internet transit relations,Aemen Lodhi; Constantine Dovrolis,Papers,,netecon2010.txt
+6,2010,paper,A decision-analytic approach for P2P cooperation policy setting,Golnaz Vakili; Thanasis G. Papaioannou; Siavash Khorsandi,Papers,,netecon2010.txt
+6,2010,paper,Innovations and upgrades in virtualized network architectures,Paul Laskowski; John Chuang,Papers,,netecon2010.txt
+6,2010,paper,"Trade & Cap: a customer-managed, market-based system for trading bandwidth allowances at a shared link",Jorge Londoño; Azer Bestavros; Nikolaos Laoutaris,Papers,,netecon2010.txt
+6,2010,paper,Tiered incentives for integrity based queuing,Fariba Khan; Carl A. Gunter,Papers,,netecon2010.txt
+6,2010,paper,Subscription dynamics and competition in communications markets,Shaolei Ren,Papers,,netecon2010.txt
+6,2010,paper,Mathematical modeling of competition in sponsored search market,Jerry Liu; Dah-Ming Chiu,Papers,,netecon2010.txt
+7,2011,session,Organizers,,,,netecon2011.txt
+7,2011,talk,Organizing committee,John R. Douceur (organizer); Asuman E. Ozdaglar (organizer),Organizers,,netecon2011.txt
+7,2011,session,Programme,,,,netecon2011.txt
+7,2011,paper,Making Currency Inexpensive with iOwe,Dave Levin; Aaron Schulman; Katrina LaCurts; Neil Spring; Bobby Bhattacharjee,Programme,,netecon2011.txt
+7,2011,paper,On the Sybil-Proofness of Accounting Mechanisms,Sven Seuken; David C. Parkes,Programme,,netecon2011.txt
+7,2011,paper,The Sunk Cost Fallacy in Reverse Auctions,Yu Wu; Hang Ung; Christina Aperjis,Programme,,netecon2011.txt
+7,2011,paper,Economics of BitTorrent Communities,Ian A. Kash; John K. Lai; Haoqi Zhang; Aviv Zohar,Programme,,netecon2011.txt
+7,2011,paper,Vanishing Signals: Trading Agent Kills Market Information,Rainer Böhme; Jens Grossklags,Programme,,netecon2011.txt
+7,2011,paper,Multi-level Revenue Sharing for Viral Marketing,Zeinab Abbassi; Vishal Misra,Programme,,netecon2011.txt
+7,2011,paper,Prisoner's Dilemma on Graphs with Large Girth,Vahideh H. Manshadi; Amin Saberi,Programme,,netecon2011.txt
+7,2011,paper,On Global Games of Regime Change in Networks,Munther A. Dahleh; Alireza Tahbaz-Salehi; John N. Tsitsiklis; Spyros I. Zoumpoulis,Programme,,netecon2011.txt
+7,2011,paper,Access Point Selection under Emerging Wireless Technologies,Ben-Alexander Cassell; Timur Alperovich; Michael P. Wellman; Brian D. Noble,Programme,,netecon2011.txt
+7,2011,paper,A Facility Location Problem under Competition,Yonatan Gur; Nicolás E. Stier Moses,Programme,,netecon2011.txt
+7,2011,paper,The Price of Free Spectrum to Heterogeneous Users,Thanh Nguyen; Hang Zhou; Randall Berry; Michael L. Honig; Rakesh Vohra,Programme,,netecon2011.txt
+7,2011,paper,Multi-period Optimal Energy Procurement and Demand Responses in Smart Grid with Uncertain Supply,Libin Jiang; Steven H. Low,Programme,,netecon2011.txt
+7,2011,paper,"Flat Versus Metered Rates, Bundling, and ""Bandwidth Hogs""",Papak Nabipay; Andrew M. Odlyzko; Zhi-Li Zhang,Programme,,netecon2011.txt
+7,2011,paper,Enabling Spectrum Sharing in Secondary Market Auctions,Ian A. Kash; Rohan Murty; David C. Parkes,Programme,,netecon2011.txt
+8,2012,session,Organizers,,,,netecon2012.txt
+8,2012,talk,Organizing committee,Ashish Goel (organizer); Arvind Krishnamurthy (organizer),Organizers,,netecon2012.txt
+8,2012,session,Programme,,,,netecon2012.txt
+8,2012,paper,Temporal Rate Limiting: Cloud Elasticity at a Flat Fee,John S. Otto; Rade Stanojevic; Nikolaos Laoutaris,Programme,,netecon2012.txt
+8,2012,paper,Fixed and Market Pricing for Cloud Services,Vineet Abhishek; Ian A. Kash; Peter B. Key,Programme,,netecon2012.txt
+8,2012,paper,Simple Sybil-Proof Mechanisms for Multi-Level Marketing,Fabio A. Drucker; Lisa Fleischer,Programme,,netecon2012.txt
+8,2012,paper,On Incentivizing Caching for P2P-VoD Systems,Weijie Wu; Richard T. B. Ma; John C. S. Lui,Programme,,netecon2012.txt
+8,2012,paper,Composition Games for Distributed Systems: The EU Grant Games,Shay Kutten; Ron Lavi; Amitabh Trehan,Programme,,netecon2012.txt
+8,2012,paper,Sharing the Cost of Backbone Networks: Simplicity vs. Precision,László Gyarmati; Michael Sirivianos; Nikolaos Laoutaris,Programme,,netecon2012.txt
+8,2012,paper,Analysis of Peering Strategy Adoption by Transit Providers in the Internet,Aemen Lodhi; Amogh Dhamdhere; Constantine Dovrolis,Programme,,netecon2012.txt
+8,2012,paper,T4P: Hybrid Interconnection for Cost Reduction,Ignacio Castro; Sergey Gorinsky,Programme,,netecon2012.txt
+8,2012,paper,Ad Auctions with Data,Hu Fu; Patrick R. Jordan; Mohammad Mahdian; Uri Nadav; Inbal Talgam-Cohen; Sergei Vassilvitskii,Programme,,netecon2012.txt
+8,2012,paper,An Economic Side-Effect for Prefix Deaggregation,Andra Lutu; Marcelo Bagnulo; Rade Stanojevic,Programme,,netecon2012.txt
+8,2012,paper,Truthful Prioritization Schemes for Spectrum Sharing,Victor Shnayder; Jeremy Hoon; David C. Parkes; Vikas Kawadia,Programme,,netecon2012.txt
+9,2012,session,Organizers,,,,netecon2012b.txt
+9,2012,talk,Organizing committee,Patrick Loiseau (organizer),Organizers,,netecon2012b.txt
+9,2012,session,Papers,,,,netecon2012b.txt
+9,2012,paper,Comparison of search engines non-neutral and neutral behaviors,Pierre Coucheney; Patrick Maillé; Bruno Tuffin,Papers,,netecon2012b.txt
+9,2012,paper,Game theoretic analysis of collusions in nonneutral networks,Manjesh Kumar Hanawal; Eitan Altman; Rajesh Sundaresan,Papers,,netecon2012b.txt
+9,2012,paper,Guaranteeing user welfare in network service: comparison of two subsidy schemes,Seung Min Yu; Seong-Lyun Kim,Papers,,netecon2012b.txt
+9,2012,paper,Newsvendor model of capacity sharing,Randall Berry; Michael L. Honig; Thanh Nguyen; Vijay G. Subramanian; Hang Zhou; Rakesh Vohra,Papers,,netecon2012b.txt
+9,2012,paper,Price differentiation in the kelly mechanism,Richard T. B. Ma; Dah-Ming Chiu; John C. S. Lui; Vishal Misra; Dan Rubenstein,Papers,,netecon2012b.txt
+9,2012,paper,The price of tussles: bankrupt in cyberspace?,Zied Ben-Houidi; Hélia Pouyllau,Papers,,netecon2012b.txt
+9,2012,paper,Peering strategy adoption by transit providers in the internet: a game theoretic approach?,Aemen Lodhi; Amogh Dhamdhere; Constantine Dovrolis,Papers,,netecon2012b.txt
+9,2012,paper,Pricing of insurance policies against cloud storage price rises,Loretta Mastroeni; Maurizio Naldi,Papers,,netecon2012b.txt
+9,2012,paper,ISP vs. ISP+CDN: can ISPs in duopoly profit by introducing CDN services?,Dongmyung Lee; Jeonghoon Mo; Jinwoo Park,Papers,,netecon2012b.txt
+9,2012,paper,On greedy network formation,András Gulyás; Attila Korösi; Dávid Szabó; Gergely Biczók,Papers,,netecon2012b.txt
+10,2013,session,Organizers,,,,netecon2013.txt
+10,2013,talk,Organizing committee,Patrick Loiseau (organizer); David C. Parkes (organizer); Jean C. Walrand (organizer),Organizers,,netecon2013.txt
+10,2013,session,Papers,,,,netecon2013.txt
+10,2013,paper,MultiDefender security games on networks,Andrew M. Smith; Yevgeniy Vorobeychik; Joshua Letchford,Papers,,netecon2013.txt
+10,2013,paper,Quantifying all-to-one network topology robustness under budget constraints,Aron Laszka; Assane Gueye,Papers,,netecon2013.txt
+10,2013,paper,A game of clicks: economic incentives to fight click fraud in ad networks,Lemonia Dritsoula; John Musacchio,Papers,,netecon2013.txt
+10,2013,paper,Demand-Insensitive price relationships in competitive private commons,Emir Kavurmacioglu; Murat Alanyali; David Starobinski,Papers,,netecon2013.txt
+10,2013,paper,"Revenue Models, Price Differentiation and Network Neutrality Implications in the Internet",Costas Courcoubetis; Kostas Sdrolias; Richard R. Weber,Papers,,netecon2013.txt
+10,2013,paper,ISP and CP revenue sharing and content piracy,Jiwon Park; Jeonghoon Mo,Papers,,netecon2013.txt
+10,2013,paper,Bayesian social learning with consumer reviews,Bar Ifrach; Costis Maglaras; Marco Scarsini,Papers,,netecon2013.txt
+10,2013,paper,Coordination with local information,Munther A. Dahleh; Alireza Tahbaz-Salehi; John N. Tsitsiklis; Spyros I. Zoumpoulis,Papers,,netecon2013.txt
+10,2013,paper,Distributed content curation on the web,Zeinab Abbassi; Nidhi Hegde; Laurent Massoulié,Papers,,netecon2013.txt
+10,2013,paper,Incentive design for heterogeneous user-generated content networks,Jie Xu; Mihaela van der Schaar,Papers,,netecon2013.txt
+10,2013,paper,Bidding with limited statistical knowledge in online auctions,Chong Jiang; Carolyn L. Beck; R. Srikant,Papers,,netecon2013.txt
+10,2013,paper,Modeling the value of information granularity in targeted advertising,Swati Rallapalli; Qiang Ma; Han Hee Song; Mario Baldi; S. Muthukrishnan; Lili Qiu,Papers,,netecon2013.txt
+10,2013,paper,"SDP: smart data pricing, from theorems to trials",Mung Chiang,Papers,,netecon2013.txt
+10,2013,paper,The economics of the cloud: price competition and congestion,Jonatha Anselmi; Danilo Ardagna; John C. S. Lui; Adam Wierman; Yunjian Xu; Zichao Yang,Papers,,netecon2013.txt
+10,2013,paper,Pricing mechanisms for a durable good monopolist,Gerardo Berbeglia; Peter Sloan; Adrian Vetta,Papers,,netecon2013.txt
+10,2013,paper,Pricing a bestseller: sales and visibility in the marketplace for mobile apps,Bar Ifrach; Rameh Johari,Papers,,netecon2013.txt
+11,2014,session,Organizers,,,,netecon2014.txt
+11,2014,talk,Organizing committee,John Chuang (organizer); Patrick Loiseau (organizer),Organizers,,netecon2014.txt
+11,2014,session,Papers,,,,netecon2014.txt
+11,2014,paper,Strategyproof Mechanisms for Purchasing a Shared Resource,Vijay Kamble; Jean C. Walrand,Papers,,netecon2014.txt
+11,2014,paper,An Iterative and Truthful MultiUnit Auction Scheme for Coordinated Sharing of Spectrum White Spaces,Saravana Manickam; Mahesh K. Marina; Sofia Pediaditaki; Maziar M. Nekovee,Papers,,netecon2014.txt
+11,2014,paper,A General Mechanism Design Methodology for Social Utility Maximization with Linear Constraints,Abhinav Sinha; Achilleas Anastasopoulos,Papers,,netecon2014.txt
+11,2014,paper,Facilitating Adoption of Services with Positive Externalities via Subsidies,Steven Weber; Roch Guérin,Papers,,netecon2014.txt
+11,2014,paper,Strategic Information Diffusion: Spread vs. Exploit,Amir Ajorlou; Ali Jadbabaie; Ali Kakhbod,Papers,,netecon2014.txt
+11,2014,paper,Harmonic Influence in Largescale Networks,Daron Acemoglu; Giacomo Como; Fabio Fagnani; Asuman E. Ozdaglar,Papers,,netecon2014.txt
+11,2014,paper,"Fair, Flexible and Feasible ISP Billing",Vamseedhar Reddyvari Raja; Srinivas Shakkottai; Amogh Dhamdhere; K. C. Claffy,Papers,,netecon2014.txt
+11,2014,paper,From advertising profits to bandwidth prices: A quantitative methodology for negotiating premium peering,László Gyarmati; Nikolaos Laoutaris; Kostas Sdrolias; Pablo Rodriguez; Costas Courcoubetis,Papers,,netecon2014.txt
+11,2014,paper,Advance Reservation Games and the Price of Conservatism,Eran Simhon; David Starobinski,Papers,,netecon2014.txt
+11,2014,paper,Proof of Activity: Extending Bitcoin's Proof of Work via Proof of Stake [Extended Abstract]y,Iddo Bentov; Charles Lee; Alex Mizrahi; Meni Rosenfeld,Papers,,netecon2014.txt
+11,2014,paper,Network Security and Contagion,Daron Acemoglu; Azarakhsh Malekian; Asuman E. Ozdaglar,Papers,,netecon2014.txt
+11,2014,paper,Differential Privacy as a Tool for Mechanism Design in Large Systems,Aaron Roth,Papers,,netecon2014.txt
+11,2014,paper,Dynamic Exchange of Communication Services,Leonidas Georgiadis; George Iosifidis; Leandros Tassiulas,Papers,,netecon2014.txt
+11,2014,paper,Generalizing Deferred Acceptance Auctions to Allow Multiple Relinquishment Options,Eiichiro Kazumori,Papers,,netecon2014.txt
+11,2014,paper,A Game of Uncoordinated Sharing of Private Spectrum Commons,Ashraf Al Daoud; George Kesidis; Jörg Liebeherr,Papers,,netecon2014.txt
+11,2014,paper,Quid Pro Quo: Reducing Peak Traffic Costs with (Subscriber) Price Incentives,Konstantinos Poularakis; Ioannis Pefkianakis; Jaideep Chandrashekar; Leandros Tassiulas,Papers,,netecon2014.txt
+11,2014,paper,Network NonNeutrality on the Internet: Content Provision Under a Subscription Revenue Model,Mohammad Hassan Lotfi; George Kesidis; Saswati Sarkar,Papers,,netecon2014.txt
+12,2015,session,Organizers,,,,netecon2015.txt
+12,2015,talk,Organizing committee,Patrick Loiseau (organizer); Aaron Roth (organizer); Adam Wierman (organizer),Organizers,,netecon2015.txt
+12,2015,session,Papers,,,,netecon2015.txt
+12,2015,paper,Impact of Content Delivery Networks on Service and Content Innovation,Patrick Maillé; Bruno Tuffin,Papers,,netecon2015.txt
+12,2015,paper,The Population Dynamics of Websites: [Extended Abstract],Kartik Ahuja; Simpson Zhang; Mihaela van der Schaar,Papers,,netecon2015.txt
+12,2015,paper,Parametric Prediction from Parametric Agents?,Yuan Luo; Nihar B. Shah; Jianwei Huang; Jean C. Walrand,Papers,,netecon2015.txt
+12,2015,paper,Privacy-Constrained Network Formation,Daron Acemoglu; Ali Makhdoumi; Azarakhsh Malekian; Asuman E. Ozdaglar,Papers,,netecon2015.txt
+12,2015,paper,The Network Effect of Privacy Choices,Arthi Ramachandran; Augustin Chaintreau,Papers,,netecon2015.txt
+12,2015,paper,Choice-based Pricing for User-Provided Connectivity?,Mohammad Hadi Afrasiabi; Roch Guérin,Papers,,netecon2015.txt
+12,2015,paper,Playing the Wrong Game: Smoothness Bounds for Congestion Games with Behavioral Biases,Reshef Meir; David C. Parkes,Papers,,netecon2015.txt
+12,2015,paper,Convergence to Strong Equilibrium in Network Design Games,Michal Feldman; Ophir Friedler,Papers,,netecon2015.txt
+12,2015,paper,Core Stable Algorithms for Coalition Games with Complementarities and Peer Effects,Mikael Touati; Rachid El Azouzi; Marceau Coupechoux; Eitan Altman; Jean-Marc Kelif,Papers,,netecon2015.txt
+12,2015,paper,Revenue Maximization for Cloud Computing Services,Cinar Kilcioglu; Costis Maglaras,Papers,,netecon2015.txt
+12,2015,paper,Dynamic Coordination Mechanisms: [Extended Abstract],Janardhan Kulkarni; Vahab S. Mirrokni,Papers,,netecon2015.txt
+12,2015,paper,Sequential Contracts for Uncertain Electricity Resources,Hamidreza Tavafoghi; Demosthenis Teneketzis,Papers,,netecon2015.txt
+12,2015,paper,On the Impact of Sharing Information in Advance Reservation Systems,Eran Simhon; David Starobinski,Papers,,netecon2015.txt
+12,2015,paper,Personalized Payments for Storage-as-a-Service,Sofia Ceppi; Ian A. Kash,Papers,,netecon2015.txt
+12,2015,paper,Modeling and Analysis of Collaborative Consumption in Peer-to-Peer Car Sharing,Saif Benjaafar; Guangwen Kong; Xiang Li,Papers,,netecon2015.txt
+13,2016,session,Organizers,,,,netecon2016.txt
+13,2016,talk,Organizing committee,Moshe Babaioff (organizer); Vishal Misra (organizer),Organizers,,netecon2016.txt
+13,2016,session,Papers,,,,netecon2016.txt
+13,2016,paper,Online Budgeted Truthful Matching,Rahul Vaze; Marceau Coupechoux,Papers,,netecon2016.txt
+13,2016,paper,Competitive Rumor Spread in Social Networks,Yongwhan Lim; Asuman E. Ozdaglar; Alexander Teytelboym,Papers,,netecon2016.txt
+13,2016,paper,Network Formation of Coalition Loyalty Programs,Arpit Goel; Vijay Kamble; Siddhartha Banerjee; Ashish Goel,Papers,,netecon2016.txt
+13,2016,paper,Two-Stage Game Theoretic Modelling of Airline Frequency and Fare Competition,Reed Harder; Vikrant Vaze,Papers,,netecon2016.txt
+13,2016,paper,The Superposition-Traffic Game,Ashish Ranjan Hota; Harsha Honnappa; Shreyas Sundaram,Papers,,netecon2016.txt
+13,2016,paper,Timelines are Publisher-Driven Caches: Analyzing and Shaping Timeline Networks,Alexandre Reiffers-Masson; Eduardo M. Hargreaves; Eitan Altman; Wouter Caarls; Daniel S. Menasché,Papers,,netecon2016.txt
+13,2016,paper,A simulation framework for uneconomic virtual bidding in day-ahead electricity markets: Short talk,Yuquan Shan; Chiara Lo Prete; George Kesidis; David J. Miller,Papers,,netecon2016.txt
+13,2016,paper,Search (Non-)Neutrality and Impact on Innovation: Short talk,Pierre L'Ecuyer; Patrick Maillé; Nicolás E. Stier Moses; Bruno Tuffin,Papers,,netecon2016.txt
+13,2016,paper,Pricing for Sharing Economy with Reputation,Qian Ma; Jianwei Huang; Tamer Basar; Ji Liu; Xudong Chen,Papers,,netecon2016.txt
+13,2016,paper,Pricing for a Hybrid Delivery Model of Video Streaming,Jean-Charles Grégoire; Angèle M. Hamel; D. Marc Kilgour,Papers,,netecon2016.txt
+13,2016,paper,Internet Service Providers vs. Over-the-Top Companies: Friends or Foes? - Short talk,Angelos Antonopoulos; Chiara Perillo; Christos V. Verikoukis,Papers,,netecon2016.txt
+13,2016,paper,How Much is Your Attention Worth?: Analysis of Prices in LinkedIn Advertising Network - Short talk,Chaolun Xia; Saikat Guha; S. Muthukrishnan,Papers,,netecon2016.txt
+13,2016,paper,Performance of a fixed reward incentive scheme for two-hop DTNs with competing relays: Short talk,Thi Thu Hang Nguyen; Olivier Brun; Balakrishna J. Prabhu,Papers,,netecon2016.txt
+14,2017,session,Organizers,,,,netecon2017.txt
+14,2017,talk,Organizing committee,Vincent Conitzer (organizer); Roch Guérin (organizer),Organizers,,netecon2017.txt
+14,2017,session,Papers,,,,netecon2017.txt
+14,2017,paper,Spatial Pricing in Ride-Sharing Networks,Kostas Bimpikis; Ozan Candogan; Daniela Sabán,Papers,,netecon2017.txt
+14,2017,paper,"Drivers, riders and service providers: the impact of the sharing economy on mobility",Saif Benjaafar; Harald Bernhard; Costas Courcoubetis,Papers,,netecon2017.txt
+14,2017,paper,A distributed mechanism for public goods allocation with dynamic learning guarantees,Abhinav Sinha; Achilleas Anastasopoulos,Papers,,netecon2017.txt
+14,2017,paper,Participation incentives on a wireless random access erasure collision channel,Vasilis Gkatzelis; Steven Weber,Papers,,netecon2017.txt
+14,2017,paper,Simple pricing schemes for the cloud,Ian A. Kash; Peter B. Key; Warut Suksompong,Papers,,netecon2017.txt
+14,2017,paper,A contract-theoretic design of mobile data plan with time flexibility,Zhiyuan Wang; Lin Gao; Jianwei Huang,Papers,,netecon2017.txt
+14,2017,paper,Designing cyber insurance policies in the presence of security interdependence,Mohammad Mahdi Khalili; Parinaz Naghizadeh; Mingyan Liu,Papers,,netecon2017.txt
+14,2017,paper,Learning context-dependent preferences from raw data,Alexander Peysakhovich; Johan Ugander,Papers,,netecon2017.txt
+14,2017,paper,A cooperative game-theoretic approach to quantify the value of personal data in networks,Michela Chessa; Patrick Loiseau,Papers,,netecon2017.txt
+14,2017,paper,Pricing social goods,Alon Eden; Tomer Ezra; Michal Feldman,Papers,,netecon2017.txt
+14,2017,paper,Quantifying the benefits of infrastructure sharing,Matthew Andrews; Milan Bradonjic; Iraj Saniee,Papers,,netecon2017.txt
+14,2017,paper,Dynamic policies for cooperative networked systems,George Iosifidis; Leandros Tassiulas,Papers,,netecon2017.txt
+15,2018,session,Organizers,,,,netecon2018.txt
+15,2018,talk,Organizing committee,Ian A. Kash (organizer); John C. S. Lui (organizer),Organizers,,netecon2018.txt
+15,2018,session,Papers,,,,netecon2018.txt
+15,2018,paper,Are Data Caps Reasonable?,Scott Jordan,Papers,,netecon2018.txt
+15,2018,paper,"Watch Ads, Earn Data: Economics of Mobile Data Rewards",Haoran Yu; Ermin Wei; Randall Berry,Papers,,netecon2018.txt
+15,2018,paper,A Winners-Take-All Incentive Mechanism for Crowd-Powered Systems,Pengfei Jiang; Weina Wang; Yao Zhou; Jingrui He; Lei Ying,Papers,,netecon2018.txt
+15,2018,paper,Relating Metric Distortion and Fairness of Social Choice Rules,Ashish Goel; Reyna Hulett; Anilesh K. Krishnaswamy,Papers,,netecon2018.txt
+15,2018,paper,Disaggregating User Evaluations Using the Shapley Value,Matthias Feldotto; Claus-Jochen Haake; Alexander Skopalik; Nadja Stroh-Maraun,Papers,,netecon2018.txt
+15,2018,paper,Optimal pricing for a peer-to-peer sharing platform under network externalities,Yunpeng Li; Costas Courcoubetis; Lingjie Duan; Richard R. Weber,Papers,,netecon2018.txt
+15,2018,paper,Diffusion in Random Networks: Impact of Degree Distribution,Vahideh H. Manshadi; Sidhant Misra; Scott Rodilitz,Papers,,netecon2018.txt
+15,2018,paper,Social Learning from Online Reviews with Product Choice,Stefano Vaccari; Costis Maglaras; Marco Scarsini,Papers,,netecon2018.txt
+15,2018,paper,Economics of UAV-provided Mobile Services,Xuehe Wang; Lingjie Duan,Papers,,netecon2018.txt
+15,2018,paper,Signaling in Online Retail: Efficacy of Public Signals,David Lingenbrink; Krishnamurthy Iyer,Papers,,netecon2018.txt
+16,2019,session,Organizers,,,,netecon2019.txt
+16,2019,talk,Organizing committee,Brendan Lucier (organizer); Bary S. R. Pradelski (organizer); Bruno Tuffin (organizer),Organizers,,netecon2019.txt
+16,2019,session,Papers,,,,netecon2019.txt
+16,2019,paper,On the Cluster Admission Problem for Cloud Computing,Ludwig Dierks; Ian A. Kash; Sven Seuken,Papers,,netecon2019.txt
+16,2019,paper,A characterization of cooperation in dynamic network games,Caleb M. Koch; Alain Rossier,Papers,,netecon2019.txt
+16,2019,paper,Max-min greedy matching,Alon Eden; Uriel Feige; Michal Feldman,Papers,,netecon2019.txt
+16,2019,paper,Computing optimal taxes in atomic congestion games,Rahul Chandan; Dario Paccagnan; Bryce L. Ferguson; Jason R. Marden,Papers,,netecon2019.txt
+16,2019,paper,Social learning with questions,Shih-Tang Su; Vijay G. Subramanian; Grant Schoenebeck,Papers,,netecon2019.txt
+16,2019,paper,Cost per action constrained auctions,Benjamin Heymann,Papers,,netecon2019.txt
+16,2019,paper,Data markets with dynamic arrival of buyers and sellers,Dmitry Moor,Papers,,netecon2019.txt
+16,2019,paper,Managing adoption under network effects,Mehrnaz Amjadi; Vijay Kamble; Theja Tulabandhula,Papers,,netecon2019.txt
+16,2019,paper,Incentivizing effort in interdependent security games using resource pooling,Mohammad Mahdi Khalili; Xueru Zhang; Mingyan Liu,Papers,,netecon2019.txt
+16,2019,paper,Contract design for purchasing private data using a biased differentially private algorithm,Mohammad Mahdi Khalili; Xueru Zhang; Mingyan Liu,Papers,,netecon2019.txt
+17,2020,session,Organizers,,,,netecon2020.txt
+17,2020,talk,Organizing committee,Grant Schoenebeck (organizer); Heinrich H. Nax (organizer); Longbo Huang (organizer),Organizers,,netecon2020.txt
+17,2020,session,Programme,,,,netecon2020.txt
+17,2020,paper,Learning Opinions in Social Networks,Vincent Conitzer; Debmalya Panigrahi; Hanrui Zhang,Programme,,netecon2020.txt
+17,2020,paper,Towards Data Auctions with Externalities,Anish Agarwal; Munther A. Dahleh; Thibaut Horel; Maryann Rui,Programme,,netecon2020.txt
+17,2020,paper,"A Closed-Loop Framework for Inference, Prediction and Control of SIR Epidemics on Networks",Ashish Ranjan Hota; Jaydeep Godbole; Sanket Kumar Singh; Philip E. Paré,Programme,,netecon2020.txt

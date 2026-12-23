@@ -1,0 +1,19 @@
+# NetEcon 2009 (4th NetEcon), held with EC 2009
+# source: https://netecon.seas.harvard.edu/NetEcon09/index09.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Bobby Bhattacharjee {Bobby Bhattacharjee Dblpbxbobbybhattacharjee} [organizer]; Ramesh Johari {Ramesh Johari Dblpiaxbahb} [organizer]
+@session Programme | 
+An Incentive Mechanism for Decongesting the Roads: A Pilot Program in Bangalore | Deepak Merugu {Deepak Merugu Dblpjgxbajfd}; Balaji S. Prabhakar {Balaji S. Prabhakar Dblpeixbhfa}; N. S. Rama
+An Axiomatic Approach to Fairness | Tian Lan {Tian Lan Dblpdbxidyb}; David Kao {David Kao Dblpfcxbjhi}; Mung Chiang {Mung Chiang Dblpgbxfdaj}; Ashutosh Sabharwal {Ashutosh Sabharwal Dblpefxcie}
+Competitive Routing over Time | Martin Hoefer {Martin Hoefer Dblphxmartinhoefer}; Vahab S. Mirrokni {Vahab S. Mirrokni Dblpmxvahabsmirrokni}; Heiko Röglin {Heiko Röglin Dblpfjxdbch}; Shang-Hua Teng {Shang-Hua Teng Dblptxshanghuateng}
+Competition, Market Coverage, and Quality Choice in Interconnected Platforms | Paul Njoroge; Asuman Ozdaglar {Asuman E. Ozdaglar Dblpdfxcihf}; Nicolas Stier-Moses {Nicolás E. Stier Moses Dblpmxnicolasestiermoses}; Gabriel Y. Weintraub {Gabriel Y. Weintraub Dblpjhxgjcj}
+Sticky Content and the Structure of the Commercial Web | Scott Duke Kominers {Scott Duke Kominers Dblpfcxhahb}
+On the Rise and Fall of ISPs | Ashlesh Sharma {Ashlesh Sharma Dblpajxifhd}; Nathan Silberman {Nathan Silberman Dblphfxbaedc}; Lakshminarayanan Subramanian {Lakshminarayanan Subramanian Dblpifxfeab}; Nicholas Economides {Nicholas Economides Dblpdbxjej}
+Discovering Digital Content in the Age of Peer-to-Peer | Paul Laskowski {Paul Laskowski Dblpibxegac}; Jeff Ubois {Jeff Ubois Dblpcgxfdfb}; David Marvit; John Chuang {John Chuang Dblpcxjohnchuang}
+Market Design & Analysis for a P2P Backup System | Sven Seuken {Sven Seuken Dblpfgxfbfb}; Denis Charles {Denis Charles Dblpaexdbgg}; Max Chickering {Max Chickering Dblpcxdavidmaxwellchickering}; Sidd Puri {Sidd Puri Dblpjixbied}
+Crowdsourcing, Attention and Productivity | Bernardo A. Huberman {Bernardo A. Huberman Dblpijxcihi}; Daniel M. Romero {Daniel M. Romero Dblpdixgjje}; Fang Wu {Fang Wu Dblpabxidgyb}
+Stay or Go? Participation in Under-Provisioned Video Streams | Dave Levin {Dave Levin Dblpadxgeci}; Daniel Malter; Neil Spring {Neil Spring Dblpsxneiltspring}; Bobby Bhattacharjee {Bobby Bhattacharjee Dblpbxbobbybhattacharjee}
+Mathematical Modeling of Advertisement and Influence Spread in Social Networks | Bridge Zhao {Bridge Qiao Zhao Dblpadxedcc}; Y. K. Li {Y. K. Li Dblpbgxihid}; John C. S. Lui {John C. S. Lui Dblplxjohncslui}; Dah-Ming Chiu {Dah-Ming Chiu Dblpcexegad}
+Social Influence and Evolution of Market Share | Simla Ceyhan {Simla Ceyhan Dblpddxjdhg}; Mohammad Mousavi {Mohammad Mousavi Dblphaxgadh}; Amin Saberi {Amin Saberi Dblpcixeabh}
+Dynamic Online-Advertising Auctions as Stochastic Scheduling | Ishai Menache {Ishai Menache Dblpgfxfcia}; Asuman Ozdaglar {Asuman E. Ozdaglar Dblpdfxcihf}; R. Srikant {R. Srikant Dblpsxrsrikant}; Daron Acemoglu {Daron Acemoglu Dblpcaxde}

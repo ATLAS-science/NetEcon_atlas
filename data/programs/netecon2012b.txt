@@ -1,0 +1,16 @@
+# NetEcon 2012, held with SIGMETRICS 2012
+# source: https://dl.acm.org/toc/sigmetrics/2012/40/2; https://dblp.org/rec/journals/sigmetrics/CoucheneyMT12.html; https://dblp.org/rec/journals/sigmetrics/HanawalAS12.html; https://dblp.org/rec/journals/sigmetrics/YuK12.html; https://dblp.org/rec/journals/sigmetrics/BerryHNSZV12.html; https://dblp.org/rec/journals/sigmetrics/MaCLMR12.html; https://dblp.org/rec/journals/sigmetrics/Ben-HouidiP12.html; https://dblp.org/rec/journals/sigmetrics/LodhiDD12.html; https://dblp.org/rec/journals/sigmetrics/MastroeniN12.html; https://dblp.org/rec/journals/sigmetrics/LeeMP12.html; https://dblp.org/rec/journals/sigmetrics/GulyasKSB12.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Patrick Loiseau {Patrick Loiseau Dblpbaxhagc} [organizer]
+@session Papers | 
+Comparison of search engines non-neutral and neutral behaviors | Pierre Coucheney {Pierre Coucheney Dblpeixfidj}; Patrick Maillé {Patrick Maillé Dblpeexegid}; Bruno Tuffin {Bruno Tuffin Dblptxbrunotuffin}
+Game theoretic analysis of collusions in nonneutral networks | Manjesh Kumar Hanawal {Manjesh Kumar Hanawal Dblpcbexhbbc}; Eitan Altman {Eitan Altman Dblpaxeitanaltman}; Rajesh Sundaresan {Rajesh Sundaresan Dblpicxcbje}
+Guaranteeing user welfare in network service: comparison of two subsidy schemes | Seung Min Yu {Seung Min Yu Dblpdjxbacgb}; Seong-Lyun Kim {Seong-Lyun Kim Dblpdcxghd}
+Newsvendor model of capacity sharing | Randall Berry {Randall Berry Dblpbxrandallberry}; Michael L. Honig {Michael L. Honig Dblphxmichaellhonig}; Thành Nguyen {Thanh Nguyen Dblpahxggheyb}; Vijay G. Subramanian {Vijay G. Subramanian Dblpdgxdjhc}; Hang Zhou {Hang Zhou Dblpcgxdhahye}; Rakesh Vohra {Rakesh Vohra Dblpvxrakeshvvohra}
+Price differentiation in the kelly mechanism | Richard T. B. Ma {Richard T. B. Ma Dblphaxddbc}; Dah Ming Chiu {Dah-Ming Chiu Dblpcexegad}; John C. S. Lui {John C. S. Lui Dblplxjohncslui}; Vishal Misra {Vishal Misra Dblpcjxghce}; Dan Rubenstein {Dan Rubenstein Dblprxdanrubenstein}
+The price of tussles: bankrupt in cyberspace? | Zied Ben-Houidi {Zied Ben-Houidi Dblpgexcfca}; Hélia Pouyllau {Hélia Pouyllau Dblpbaxbhab}
+Peering strategy adoption by transit providers in the internet: a game theoretic approach? | Aemen Lodhi {Aemen Lodhi Dblpbdxbbded}; Amogh Dhamdhere {Amogh Dhamdhere Dblpcexdjji}; Constantine Dovrolis {Constantine Dovrolis Dblpdxconstantinosdovrolis}
+Pricing of insurance policies against cloud storage price rises | Loretta Mastroeni {Loretta Mastroeni Dblpbexhjjj}; Maurizio Naldi {Maurizio Naldi Dblpabxge}
+ISP vs. ISP+CDN: can ISPs in duopoly profit by introducing CDN services? | Dongmyung Lee {Dongmyung Lee Dblpcjxcbaj}; Jeonghoon Mo {Jeonghoon Mo Dblpihxebba}; Jinwoo Park {Jinwoo Park Dblpgbxbdcg}
+On greedy network formation | András Gulyás {András Gulyás Dblpbixebha}; Attila Korösi {Attila Korösi Dblpedxdjec}; Dávid Szabó {Dávid Szabó Dblpbbhxafhc}; Gergely Biczók {Gergely Biczók Dblpidxcbia}

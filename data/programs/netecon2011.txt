@@ -1,0 +1,20 @@
+# NetEcon 2011 (6th NetEcon), held with EC 2011
+# source: https://netecon.seas.harvard.edu/NetEcon11/index11.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | John R. Douceur {John R. Douceur Dblpihxbcdb} [organizer]; Asuman Ozdaglar {Asuman E. Ozdaglar Dblpdfxcihf} [organizer]
+@session Programme | 
+Making Currency Inexpensive with iOwe | Dave Levin {Dave Levin Dblpadxgeci}; Aaron Schulman {Aaron Schulman Dblphhxdgcg}; Katrina LaCurts {Katrina LaCurts Dblpifxdagi}; Neil Spring {Neil Spring Dblpsxneiltspring}; Bobby Bhattacharjee {Bobby Bhattacharjee Dblpbxbobbybhattacharjee}
+On the Sybil-Proofness of Accounting Mechanisms | Sven Seuken {Sven Seuken Dblpfgxfbfb}; David C. Parkes {David C. Parkes Dblppxdavidcparkes}
+The Sunk Cost Fallacy in Reverse Auctions | Yu Wu; Hang Ung {Hang Ung Dblpabxidaj}; Christina Aperjis {Christina Aperjis Dblpabxjgg}
+Economics of BitTorrent Communities | Ian A. Kash {Ian A. Kash Dblpjjxgid}; John K. Lai {John K. Lai Dblpagxjjcd}; Haoqi Zhang {Haoqi Zhang Dblpgfxhbgb}; Aviv Zohar {Aviv Zohar Dblpjcxecgj}
+Vanishing Signals: Trading Agent Kills Market Information | Rainer Böhme {Rainer Böhme Dblpfcxgcjf}; Jens Grossklags {Jens Grossklags Dblpcixdiff}
+Multi-level Revenue Sharing for Viral Marketing | Zeinab Abbassi {Zeinab Abbassi Dblphdxdifg}; Vishal Misra {Vishal Misra Dblpcjxghce}
+Prisoner's Dilemma on Graphs with Large Girth | Vahideh H. Manshadi {Vahideh H. Manshadi Dblpgexidbj}; Amin Saberi {Amin Saberi Dblpcixeabh}
+On Global Games of Regime Change in Networks | Munther A. Dahleh {Munther A. Dahleh Dblpcexcfec}; Alireza Tahbaz-Salehi {Alireza Tahbaz-Salehi Dblpbexgejj}; John N. Tsitsiklis {John N. Tsitsiklis Dblpaaxefgd}; Spyros I. Zoumpoulis {Spyros I. Zoumpoulis Dblphaxjefg}
+Access Point Selection under Emerging Wireless Technologies | Ben-Alexander Cassell {Ben-Alexander Cassell Dblpgbxifce}; Timur Alperovich {Timur Alperovich Dblpdcxifhd}; Michael P. Wellman {Michael P. Wellman Dblpwxmichaelpwellman}; Brian D. Noble {Brian D. Noble Dblpnxbriandnoble}
+A Facility Location Problem under Competition | Yonatan Gur {Yonatan Gur Dblpbegxahja}; Nicolás E. Stier Moses {Nicolás E. Stier Moses Dblpmxnicolasestiermoses}
+The Price of Free Spectrum to Heterogeneous Users | Thanh Nguyen {Thanh Nguyen Dblpahxggheyb}; Hang Zhou {Hang Zhou Dblpcgxdhahye}; Randall A. Berry {Randall Berry Dblpbxrandallberry}; Michael L. Honig {Michael L. Honig Dblphxmichaellhonig}; Rakesh Vohra {Rakesh Vohra Dblpvxrakeshvvohra}
+Multi-period Optimal Energy Procurement and Demand Responses in Smart Grid with Uncertain Supply | Libin Jiang {Libin Jiang Dblpgjxggcd}; Steven H. Low {Steven H. Low Dblplxstevenhlow}
+Flat Versus Metered Rates, Bundling, and "Bandwidth Hogs" | Papak Nabipay {Papak Nabipay Dblpicxidff}; Andrew M. Odlyzko {Andrew M. Odlyzko Dblpoxandrewmodlyzko}; Zhi-Li Zhang {Zhi-Li Zhang Dblpahxfjaf}
+Enabling Spectrum Sharing in Secondary Market Auctions | Ian A. Kash {Ian A. Kash Dblpjjxgid}; Rohan Murty {Rohan Murty Dblpbgxdfia}; David C. Parkes {David C. Parkes Dblppxdavidcparkes}

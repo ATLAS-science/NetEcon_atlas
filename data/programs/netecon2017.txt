@@ -1,0 +1,18 @@
+# NetEcon 2017 (12th NetEcon), held with EC 2017
+# source: https://doi.org/10.1145/3106723; https://dblp.org/rec/conf/sigecom/BimpikisCS17.html; https://dblp.org/rec/conf/sigecom/BenjaafarBC17.html; https://dblp.org/rec/conf/sigecom/SinhaA17.html; https://dblp.org/rec/conf/sigecom/GkatzelisW17.html; https://dblp.org/rec/conf/sigecom/KashKS17.html; https://dblp.org/rec/conf/sigecom/WangGH17.html; https://dblp.org/rec/conf/sigecom/KhaliliNL17.html; https://dblp.org/rec/conf/sigecom/PeysakhovichU17.html; https://dblp.org/rec/conf/sigecom/ChessaL17.html; https://dblp.org/rec/conf/sigecom/EdenEF17.html; https://dblp.org/rec/conf/sigecom/AndrewsBS17.html; https://dblp.org/rec/conf/sigecom/IosifidisT17.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Vincent Conitzer {Vincent Conitzer Dblpcxvincentconitzer} [organizer]; Roch Guérin {Roch Guérin Dblpbfxhef} [organizer]
+@session Papers | 
+Spatial Pricing in Ride-Sharing Networks | Kostas Bimpikis {Kostas Bimpikis Dblpgfxiicb}; Ozan Candogan {Ozan Candogan Dblpbhxibeh}; Daniela Sabán {Daniela Sabán Dblpbcxiaef}
+Drivers, riders and service providers: the impact of the sharing economy on mobility | Saif Benjaafar {Saif Benjaafar Dblpadxiae}; Harald Bernhard {Harald Bernhard Dblpcagxegdh}; Costas Courcoubetis {Costas Courcoubetis Dblpdfxfdhg}
+A distributed mechanism for public goods allocation with dynamic learning guarantees | Abhinav Sinha {Abhinav Sinha Dblpjixbadfi}; Achilleas Anastasopoulos {Achilleas Anastasopoulos Dblpgfxgeeb}
+Participation incentives on a wireless random access erasure collision channel | Vasilis Gkatzelis {Vasilis Gkatzelis Dblphcxhgaj}; Steven Weber {Steven Weber Dblpccaxgjjb}
+Simple pricing schemes for the cloud | Ian A. Kash {Ian A. Kash Dblpjjxgid}; Peter B. Key {Peter B. Key Dblpccxdefi}; Warut Suksompong {Warut Suksompong Dblpbfbxigjg}
+A contract-theoretic design of mobile data plan with time flexibility | Zhiyuan Wang {Zhiyuan Wang Dblpdcxddfbye}; Lin Gao {Lin Gao Dblpjcxcideyb}; Jianwei Huang {Jianwei Huang Dblphhxgcdyb}
+Designing cyber insurance policies in the presence of security interdependence | Mohammad Mahdi Khalili {Mohammad Mahdi Khalili Dblpbfjxcbgdyb}; Parinaz Naghizadeh {Parinaz Naghizadeh Dblpbccxgadb}; Mingyan Liu {Mingyan Liu Dblpjhxfhcf}
+Learning context-dependent preferences from raw data | Alexander Peysakhovich {Alexander Peysakhovich Dblpbehxfjca}; Johan Ugander {Johan Ugander Dblpbdxbafec}
+A cooperative game-theoretic approach to quantify the value of personal data in networks | Michela Chessa {Michela Chessa Dblpbdaxjjgb}; Patrick Loiseau {Patrick Loiseau Dblpbaxhagc}
+Pricing social goods | Alon Eden {Alon Eden Dblpbfhxgage}; Tomer Ezra {Tomer Ezra Dblpcaaxibgg}; Michal Feldman {Michal Feldman Dblpedxbege}
+Quantifying the benefits of infrastructure sharing | Matthew Andrews {Matthew Andrews Dblpaxmatthewandrews}; Milan Bradonjic {Milan Bradonjic Dblpcjxfeei}; Iraj Saniee {Iraj Saniee Dblpefxbha}
+Dynamic policies for cooperative networked systems | George Iosifidis {George Iosifidis Dblpiaxhehf}; Leandros Tassiulas {Leandros Tassiulas Dblpadxdied}

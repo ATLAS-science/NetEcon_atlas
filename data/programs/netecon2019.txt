@@ -1,0 +1,16 @@
+# NetEcon 2019 (14th NetEcon), held with SIGMETRICS 2019
+# source: https://doi.org/10.1145/3338506; https://dblp.org/rec/conf/netecon/DierksKS19.html; https://dblp.org/rec/conf/netecon/KochR19.html; https://dblp.org/rec/conf/netecon/EdenFF19.html; https://dblp.org/rec/conf/netecon/ChandanPFM19.html; https://dblp.org/rec/conf/netecon/SuSS19.html; https://dblp.org/rec/conf/netecon/Heymann19.html; https://dblp.org/rec/conf/netecon/Moor19.html; https://dblp.org/rec/conf/netecon/AmjadiKT19.html; https://dblp.org/rec/conf/netecon/KhaliliZL19a.html; https://dblp.org/rec/conf/netecon/KhaliliZL19.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Brendan Lucier {Brendan Lucier Dblpajxgbjb} [organizer]; Bary S. R. Pradelski {Bary S. R. Pradelski Dblpegxbbeii} [organizer]; Bruno Tuffin {Bruno Tuffin Dblptxbrunotuffin} [organizer]
+@session Papers | 
+On the Cluster Admission Problem for Cloud Computing | Ludwig Dierks {Ludwig Dierks Dblpcbixfgcf}; Ian A. Kash {Ian A. Kash Dblpjjxgid}; Sven Seuken {Sven Seuken Dblpfgxfbfb}
+A characterization of cooperation in dynamic network games | Caleb M. Koch {Caleb M. Koch Dblpcefxgdbi}; Alain Rossier {Alain Rossier Dblpcefxgdeb}
+Max-min greedy matching | Alon Eden {Alon Eden Dblpbfhxgage}; Uriel Feige {Uriel Feige Dblpfxurielfeige}; Michal Feldman {Michal Feldman Dblpedxbege}
+Computing optimal taxes in atomic congestion games | Rahul Chandan {Rahul Chandan Dblpccdxebfg}; Dario Paccagnan {Dario Paccagnan Dblpbhfxjded}; Bryce L. Ferguson {Bryce L. Ferguson Dblpcefxgdcd}; Jason R. Marden {Jason R. Marden Dblpggxegch}
+Social learning with questions | Shih-Tang Su {Shih-Tang Su Dblpbfaxgchg}; Vijay G. Subramanian {Vijay G. Subramanian Dblpdgxdjhc}; Grant Schoenebeck {Grant Schoenebeck Dblpcbxbgdd}
+Cost per action constrained auctions | Benjamin Heymann {Benjamin Heymann Dblpbjdxaech}
+Data markets with dynamic arrival of buyers and sellers | Dmitry Moor {Dmitry Moor Dblpbedxahje}
+Managing adoption under network effects | Mehrnaz Amjadi {Mehrnaz Amjadi Dblpcbixgbaf}; Vijay Kamble {Vijay Kamble Dblpibxidff}; Theja Tulabandhula {Theja Tulabandhula Dblpfdxchgc}
+Incentivizing effort in interdependent security games using resource pooling | Mohammad Mahdi Khalili {Mohammad Mahdi Khalili Dblpbfjxcbgdyb}; Xueru Zhang {Xueru Zhang Dblpfbxihgb}; Mingyan Liu {Mingyan Liu Dblpjhxfhcf}
+Contract design for purchasing private data using a biased differentially private algorithm | Mohammad Mahdi Khalili {Mohammad Mahdi Khalili Dblpbfjxcbgdyb}; Xueru Zhang {Xueru Zhang Dblpfbxihgb}; Mingyan Liu {Mingyan Liu Dblpjhxfhcf}
