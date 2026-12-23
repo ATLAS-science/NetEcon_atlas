@@ -1,0 +1,258 @@
+# One row per programme item of NetEcon (W-PIN). Read by tools/import_items.py.
+year	kind	title	people	source
+2005	session	Organizers		https://doi.org/10.1145/1080192
+2005	talk	Organizing committee	Eric J. Friedman [organizer]#f/EricJFriedman;Emin Gün Sirer [organizer]#s/EminGunSirer	https://doi.org/10.1145/1080192
+2005	session	Papers		https://doi.org/10.1145/1080192
+2005	paper	Self-recharging virtual currency	David Irwin#28/760-1;Jeffrey S. Chase#c/JSChase;Laura E. Grit#77/1381;Aydan R. Yumerefendi#75/6541	https://dblp.org/rec/conf/sigcomm/0001CGY05.html
+2005	paper	Addressing strategic behavior in a deployed microeconomic resource allocator	Chaki Ng#80/1360;Philip Buonadonna#30/4267;Brent N. Chun#c/BrentNChun;Alex C. Snoeren#s/AlexCSnoeren;Amin Vahdat#v/AminVahdat	https://dblp.org/rec/conf/sigcomm/NgBCSV05.html
+2005	paper	An asynchronous and secure ascending peer-to-peer auction	Daniel Rolli#11/1593;Michael Conrad#38/5811;Dirk Neumann#90/1401;Christoph Sorge#35/266	https://dblp.org/rec/conf/sigcomm/RolliC0S05.html
+2005	paper	Influences on cooperation in BitTorrent communities	Nazareno Andrade#14/1054;Miranda Mowbray#64/4283;Aliandro Lima#66/6150;Gustavo Wagner#52/2760;Matei Ripeanu#93/24	https://dblp.org/rec/conf/sigcomm/AndradeMLWR05.html
+2005	paper	Incentives in BitTorrent induce free riding	Seung Jun#39/5577;Mustaque Ahamad#73/3162	https://dblp.org/rec/conf/sigcomm/JunA05.html
+2005	paper	A new mechanism for the free-rider problem	Sujay Sanghavi#69/4911;Bruce E. Hajek#h/BruceEHajek	https://dblp.org/rec/conf/sigcomm/SanghaviH05.html
+2005	paper	Sybilproof reputation mechanisms	Alice Cheng#158/8532;Eric Friedman#01/4734	https://dblp.org/rec/conf/sigcomm/ChengF05.html
+2005	paper	Avoiding ballot stuffing in eBay-like reputation systems	Rajat Bhattacharjee#95/6473;Ashish Goel#g/AshishGoel	https://dblp.org/rec/conf/sigcomm/BhattacharjeeG05.html
+2005	paper	Fighting peer-to-peer SPAM and decoys with object reputation	Kevin Walsh#50/5661-1;Emin Gün Sirer#s/EminGunSirer	https://dblp.org/rec/conf/sigcomm/WalshS05.html
+2005	paper	Reputation-based pricing of P2P services	Radu Jurca#39/3247;Boi Faltings#f/BoiFaltings	https://dblp.org/rec/conf/sigcomm/JurcaF05.html
+2005	paper	Reputation premiums in electronic peer-to-peer markets: analyzing textual feedback and network structure	Anindya Ghose#53/2620;Panagiotis G. Ipeirotis#39/986;Arun Sundararajan#41/2577	https://dblp.org/rec/conf/sigcomm/GhoseIS05.html
+2006	session	Organizers		https://netecon.seas.harvard.edu/NetEcon06/index06.html
+2006	talk	Organizing committee	Jeffrey S. Chase [organizer]#c/JSChase;Nick Feamster [organizer]#87/840;Tim Roughgarden [organizer]#r/TimRoughgarden	https://netecon.seas.harvard.edu/NetEcon06/index06.html
+2006	session	Programme		https://netecon.seas.harvard.edu/NetEcon06/index06.html
+2006	paper	Assessing the Assumptions Underlying Mechanism Design for the Internet	Steven Bauer#42/5540;Peyman Faratin#16/6260;Robert Beverly#12/1817	https://netecon.seas.harvard.edu/NetEcon06/index06.html
+2006	paper	Punishment in Selfish Wireless Networks: A Game Theoretic Analysis	Dave Levin#03/6428	https://netecon.seas.harvard.edu/NetEcon06/index06.html
+2006	paper	Why Share in Peer-to-Peer Networks?	Lian Jian#95/5081;Jeffrey K. MacKie-Mason#54/4309	https://netecon.seas.harvard.edu/NetEcon06/index06.html
+2006	paper	Peer-to-Peer Filesharing and the Market for Digital Information Goods	Ramon Casadesus-Masanell#83/71;Andres Hervas-Drane#28/1501	https://netecon.seas.harvard.edu/NetEcon06/index06.html
+2006	paper	Improving Robustness of Peer-to-Peer Streaming with Incentives	Vinay S. Pai#84/6565;Alexander E. Mohr#53/6777	https://netecon.seas.harvard.edu/NetEcon06/index06.html
+2006	paper	Dandelion: Secure Cooperative Content Distribution with Robust Incentives	Michael Sirivianos#92/5463;Xiaowei Yang#y/XiaoweiYang;Stanislaw Jarecki#10/6573	https://netecon.seas.harvard.edu/NetEcon06/index06.html
+2006	paper	Rational Secret Sharing, Revisited: "I'll Tell You if You'll Tell Me"	S. Dov Gordon#73/2739;Jonathan Katz#k/JonathanKatz	https://netecon.seas.harvard.edu/NetEcon06/index06.html
+2006	paper	Path Auction Games When an Agent Can Own Multiple Edges	Ye Du#;Rahul Sami#20/2069;Yaoyun Shi#05/2159	https://netecon.seas.harvard.edu/NetEcon06/index06.html
+2006	paper	Bootstrapping the Long Tail in Peer to Peer Systems	Bernardo A. Huberman#89/2878;Fang Wu#01/836-1	https://netecon.seas.harvard.edu/NetEcon06/index06.html
+2006	paper	Incentive Based Ranking Mechanisms	Rajat Bhattacharjee#95/6473;Ashish Goel#g/AshishGoel	https://netecon.seas.harvard.edu/NetEcon06/index06.html
+2006	paper	Havelaar: A Robust and Efficient Reputation System for Active Peer-to-Peer Systems	Dominik Grolimund#08/4247;Luzius Meisser#61/4381;Stefan Schmid#58/3289-1;Roger Wattenhofer#w/RogerWattenhofer	https://netecon.seas.harvard.edu/NetEcon06/index06.html
+2006	paper	Manipulability of PageRank under Sybil Strategies	Alice Cheng#158/8532;Eric J. Friedman#f/EricJFriedman	https://netecon.seas.harvard.edu/NetEcon06/index06.html
+2007	session	Organizers		https://netecon.seas.harvard.edu/NetEcon07/index07.html
+2007	talk	Organizing committee	Daniel Grosu [organizer]#g/DanielGrosu;Ratul Mahajan [organizer]#81/6327;Rahul Sami [organizer]#20/2069	https://netecon.seas.harvard.edu/NetEcon07/index07.html
+2007	session	Programme		https://netecon.seas.harvard.edu/NetEcon07/index07.html
+2007	paper	An Economically Principled Generative Model of AS Graph Connectivity	Jacomo Corbo#52/5025;Shaili Jain#33/6992;Michael Mitzenmacher#74/838;David C. Parkes#p/DavidCParkes	https://netecon.seas.harvard.edu/NetEcon07/index07.html
+2007	paper	Economics of Overlay Networks: An Industrial Organization Perspective on Network Economics	Peyman Faratin#16/6260	https://netecon.seas.harvard.edu/NetEcon07/index07.html
+2007	paper	A Pluralist Approach to Interdomain Communication Security	Ioannis C. Avramopoulos#40/5363;Jennifer Rexford#r/JenniferRexford	https://netecon.seas.harvard.edu/NetEcon07/index07.html
+2007	paper	On the Impact of P2P Incentive Mechanisms on User Behavior	Manaf Zghaibeh#92/3391;Kostas G. Anagnostakis#60/7008	https://netecon.seas.harvard.edu/NetEcon07/index07.html
+2007	paper	BitStore: An Incentive-Compatible Solution for Blocked Downloads in BitTorrent	Anirudh Ramachandran#40/2527;Atish Das Sarma#46/4888;Nick Feamster#87/840	https://netecon.seas.harvard.edu/NetEcon07/index07.html
+2007	paper	Boycotting and Extorting Nodes in an Internetwork	Dave Levin#03/6428;Adam Bender#37/2221;Cristian Lumezanu#23/3990;Neil Spring#s/NeilTSpring;Bobby Bhattacharjee#b/BobbyBhattacharjee	https://netecon.seas.harvard.edu/NetEcon07/index07.html
+2007	paper	Automated Design of Near Optimal Auctions for Real Life	Yuri Rabinovich#86/5109;Amir Ronen#49/3193	https://netecon.seas.harvard.edu/NetEcon07/index07.html
+2007	paper	Truthful Polynomial Time Optimal Welfare Keyword Auctions with Budget Constraints	Elan Pavlov#81/826	https://netecon.seas.harvard.edu/NetEcon07/index07.html
+2007	paper	A Decentralized Auction Framework to Promote Efficient Resource Allocation in Open Computational Grids	Laura Kang#40/1404;David C. Parkes#p/DavidCParkes	https://netecon.seas.harvard.edu/NetEcon07/index07.html
+2007	paper	Efficient Topologies in Network Routing Games	Amir Epstein#70/1434;Michal Feldman#43/1464;Yishay Mansour#m/YishayMansour	https://netecon.seas.harvard.edu/NetEcon07/index07.html
+2008	session	Organizers		https://doi.org/10.1145/1403027
+2008	talk	Organizing committee	Joan Feigenbaum [organizer]#f/JoanFeigenbaum;Yang Richard Yang [organizer]#y/YangRichardYang	https://doi.org/10.1145/1403027
+2008	session	Papers		https://doi.org/10.1145/1403027
+2008	paper	User-directed routing: from theory, towards practice	Paul Laskowski#81/4602;Benjamin Johnson#84/2126-1;John Chuang#c/JohnChuang	https://dblp.org/rec/conf/sigcomm/LaskowskiJC08.html
+2008	paper	Cooperative content distribution and traffic engineering	Wenjie Jiang#03/3399;Rui Zhang-Shen#66/2050;Jennifer Rexford#r/JenniferRexford;Mung Chiang#61/5309	https://dblp.org/rec/conf/sigcomm/JiangZRC08.html
+2008	paper	Can ISPs be profitable without violating “network neutrality”?	Amogh Dhamdhere#24/3998;Constantine Dovrolis#d/ConstantinosDovrolis	https://dblp.org/rec/conf/sigcomm/DhamdhereD08.html
+2008	paper	Auction, but don't block	Xiaowei Yang#y/XiaoweiYang	https://dblp.org/rec/conf/sigcomm/Yang08.html
+2008	paper	A local mean field analysis of security investments in networks	Marc Lelarge#21/462;Jean Bolot#b/JCBolot	https://dblp.org/rec/conf/sigcomm/LelargeB08.html
+2008	paper	Efficiency of selfish investments in network security	Libin Jiang#69/6623;Venkat Anantharam#28/23;Jean C. Walrand#w/JeanCWalrand	https://dblp.org/rec/conf/sigcomm/JiangAW08.html
+2008	paper	SpySaver: using incentives to address spyware	Stefan Saroiu#17/3782;Alec Wolman#06/915	https://dblp.org/rec/conf/sigcomm/SaroiuW08.html
+2008	paper	Using insurance to increase internet security	Svetlana Radosavac#93/948;James Kempf#39/5920;Ulas C. Kozat#11/4993	https://dblp.org/rec/conf/sigcomm/RadosavacKK08.html
+2008	paper	Dynamics of competition between incumbent and emerging network technologies	Youngmi Jin#76/3318;Soumya Sen#57/3852-4;Roch Guérin#15/745;Kartik Hosanagar#50/4853;Zhi-Li Zhang#07/5905	https://dblp.org/rec/conf/sigcomm/JinSGHZ08.html
+2008	paper	Pricing internet access for disloyal users: a game-theoretic analysis	Gergely Biczók#83/2180;Sándor Kardos#66/211;Tuan Anh Trinh#57/2295	https://dblp.org/rec/conf/sigcomm/BiczokKT08.html
+2008	paper	Interconnecting eyeballs to content: a shapley value perspective on isp peering and settlement	Richard T. B. Ma#70/3312;Dah-Ming Chiu#24/4603;John C. S. Lui#l/JohnCSLui;Vishal Misra#29/6724;Dan Rubenstein#r/DanRubenstein	https://dblp.org/rec/conf/sigcomm/MaCLMR08.html
+2008	paper	Trading potatoes in distributed multi-tier routing systems	Yuval Shavitt#83/1922;Yaron Singer#82/4709	https://dblp.org/rec/conf/sigcomm/ShavittS08.html
+2008	paper	Handling interdependent values in an auction mechanism for bandwidth allocation in tactical data networks	Mark Klein#26/6023;Gabriel A. Moreno#10/4583;David C. Parkes#p/DavidCParkes;Daniel Plakosh#97/678;Sven Seuken#56/5151;Kurt C. Wallnau#96/2207	https://dblp.org/rec/conf/sigcomm/KleinMPPSW08.html
+2008	paper	Reputation markets	Xiang Yan#31/1501;Benjamin Van Roy#41/4314	https://dblp.org/rec/conf/sigcomm/YanR08.html
+2008	paper	Incentivizing outsourced computation	Mira Belenkiy#40/6834;Melissa Chase#06/1661;C. Christopher Erway#88/4103;John Jannotti#92/6868;Alptekin Küpçü#33/4077;Anna Lysyanskaya#70/3375	https://dblp.org/rec/conf/sigcomm/BelenkiyCEJKL08.html
+2008	paper	Motivating participation in internet routing overlays	Dave Levin#03/6428;Randolph Baden#26/3635;Cristian Lumezanu#23/3990;Neil Spring#s/NeilTSpring;Bobby Bhattacharjee#b/BobbyBhattacharjee	https://dblp.org/rec/conf/sigcomm/LevinBLSB08.html
+2008	paper	Mathematical modeling of incentive policies in p2p systems	Bridge Qiao Zhao#03/4322;John C. S. Lui#l/JohnCSLui;Dah-Ming Chiu#24/4603	https://dblp.org/rec/conf/sigcomm/ZhaoLC08.html
+2008	paper	Optimal pricing strategy for wireless social community networks	Amin Mazloumian#08/3141;Mohammad Hossein Manshaei#06/373;Márk Félegyházi#01/4380;Jean-Pierre Hubaux#h/JPHubaux	https://dblp.org/rec/conf/sigcomm/MazloumianMFH08.html
+2009	session	Organizers		https://netecon.seas.harvard.edu/NetEcon09/index09.html
+2009	talk	Organizing committee	Bobby Bhattacharjee [organizer]#b/BobbyBhattacharjee;Ramesh Johari [organizer]#80/1071	https://netecon.seas.harvard.edu/NetEcon09/index09.html
+2009	session	Programme		https://netecon.seas.harvard.edu/NetEcon09/index09.html
+2009	paper	An Incentive Mechanism for Decongesting the Roads: A Pilot Program in Bangalore	Deepak Merugu#96/10953;Balaji S. Prabhakar#48/1750;N. S. Rama#	https://netecon.seas.harvard.edu/NetEcon09/index09.html
+2009	paper	An Axiomatic Approach to Fairness	Tian Lan#31/83-1;David Kao#52/1978;Mung Chiang#61/5309;Ashutosh Sabharwal#45/284	https://netecon.seas.harvard.edu/NetEcon09/index09.html
+2009	paper	Competitive Routing over Time	Martin Hoefer#h/MartinHoefer;Vahab S. Mirrokni#m/VahabSMirrokni;Heiko Röglin#59/3127;Shang-Hua Teng#t/ShangHuaTeng	https://netecon.seas.harvard.edu/NetEcon09/index09.html
+2009	paper	Competition, Market Coverage, and Quality Choice in Interconnected Platforms	Paul Njoroge#;Asuman Ozdaglar#35/2875;Nicolas Stier-Moses#m/NicolasEStierMoses;Gabriel Y. Weintraub#97/6929	https://netecon.seas.harvard.edu/NetEcon09/index09.html
+2009	paper	Sticky Content and the Structure of the Commercial Web	Scott Duke Kominers#52/7071	https://netecon.seas.harvard.edu/NetEcon09/index09.html
+2009	paper	On the Rise and Fall of ISPs	Ashlesh Sharma#09/8573;Nathan Silberman#75/10432;Lakshminarayanan Subramanian#85/5401;Nicholas Economides#31/949	https://netecon.seas.harvard.edu/NetEcon09/index09.html
+2009	paper	Discovering Digital Content in the Age of Peer-to-Peer	Paul Laskowski#81/4602;Jeff Ubois#26/5351;David Marvit#;John Chuang#c/JohnChuang	https://netecon.seas.harvard.edu/NetEcon09/index09.html
+2009	paper	Market Design & Analysis for a P2P Backup System	Sven Seuken#56/5151;Denis Charles#04/3166;Max Chickering#c/DavidMaxwellChickering;Sidd Puri#98/1843	https://netecon.seas.harvard.edu/NetEcon09/index09.html
+2009	paper	Crowdsourcing, Attention and Productivity	Bernardo A. Huberman#89/2878;Daniel M. Romero#38/6994;Fang Wu#01/836-1	https://netecon.seas.harvard.edu/NetEcon09/index09.html
+2009	paper	Stay or Go? Participation in Under-Provisioned Video Streams	Dave Levin#03/6428;Daniel Malter#;Neil Spring#s/NeilTSpring;Bobby Bhattacharjee#b/BobbyBhattacharjee	https://netecon.seas.harvard.edu/NetEcon09/index09.html
+2009	paper	Mathematical Modeling of Advertisement and Influence Spread in Social Networks	Bridge Zhao#03/4322;Y. K. Li#16/8783;John C. S. Lui#l/JohnCSLui;Dah-Ming Chiu#24/4603	https://netecon.seas.harvard.edu/NetEcon09/index09.html
+2009	paper	Social Influence and Evolution of Market Share	Simla Ceyhan#33/9376;Mohammad Mousavi#70/6037;Amin Saberi#28/4017	https://netecon.seas.harvard.edu/NetEcon09/index09.html
+2009	paper	Dynamic Online-Advertising Auctions as Stochastic Scheduling	Ishai Menache#65/5280;Asuman Ozdaglar#35/2875;R. Srikant#s/RSrikant;Daron Acemoglu#20/34	https://netecon.seas.harvard.edu/NetEcon09/index09.html
+2010	session	Organizers		https://doi.org/10.1145/1879082
+2010	talk	Organizing committee	Mike Dahlin [organizer]#d/MDahlin;Milan Vojnovic [organizer]#00/1815	https://doi.org/10.1145/1879082
+2010	session	Papers		https://doi.org/10.1145/1879082
+2010	paper	Liquidity in credit networks: a little trust goes a long way	Pranav Dandekar#71/8315;Ashish Goel#g/AshishGoel;Ramesh Govindan#g/RameshGovindan;Ian Post#45/7254	https://dblp.org/rec/conf/osdi/DandekarGGP10.html
+2010	paper	Collusion-resilient credit-based reputations for peer-to-peer content distribution	Dinh Nguyen Tran#50/2403;Jinyang Li#79/572-1;Lakshminarayanan Subramanian#85/5401	https://dblp.org/rec/conf/osdi/TranLS10.html
+2010	paper	Content pricing in peer-to-peer networks	Jaeok Park#20/6049;Mihaela van der Schaar#s/MihaelavanderSchaar	https://dblp.org/rec/conf/osdi/ParkS10.html
+2010	paper	A network formation model for internet transit relations	Aemen Lodhi#13/11343;Constantine Dovrolis#d/ConstantinosDovrolis	https://dblp.org/rec/conf/osdi/LodhiD10.html
+2010	paper	A decision-analytic approach for P2P cooperation policy setting	Golnaz Vakili#83/7714;Thanasis G. Papaioannou#80/50;Siavash Khorsandi#74/4836	https://dblp.org/rec/conf/osdi/VakiliPK10.html
+2010	paper	Innovations and upgrades in virtualized network architectures	Paul Laskowski#81/4602;John Chuang#c/JohnChuang	https://dblp.org/rec/conf/osdi/LaskowskiC10.html
+2010	paper	Trade & Cap: a customer-managed, market-based system for trading bandwidth allowances at a shared link	Jorge Londoño#75/2573;Azer Bestavros#b/ABestavros;Nikolaos Laoutaris#04/5326	https://dblp.org/rec/conf/osdi/LondonoBL10.html
+2010	paper	Tiered incentives for integrity based queuing	Fariba Khan#68/5736;Carl A. Gunter#g/CarlAGunter	https://dblp.org/rec/conf/osdi/KhanG10.html
+2010	paper	Subscription dynamics and competition in communications markets	Shaolei Ren#60/4548	https://dblp.org/rec/conf/osdi/Ren10.html
+2010	paper	Mathematical modeling of competition in sponsored search market	Jerry Liu#35/874;Dah Ming Chiu#24/4603	https://dblp.org/rec/conf/osdi/LiuC10.html
+2011	session	Organizers		https://netecon.seas.harvard.edu/NetEcon11/index11.html
+2011	talk	Organizing committee	John R. Douceur [organizer]#87/1231;Asuman Ozdaglar [organizer]#35/2875	https://netecon.seas.harvard.edu/NetEcon11/index11.html
+2011	session	Programme		https://netecon.seas.harvard.edu/NetEcon11/index11.html
+2011	paper	Making Currency Inexpensive with iOwe	Dave Levin#03/6428;Aaron Schulman#77/3626;Katrina LaCurts#85/3068;Neil Spring#s/NeilTSpring;Bobby Bhattacharjee#b/BobbyBhattacharjee	https://netecon.seas.harvard.edu/NetEcon11/index11.html
+2011	paper	On the Sybil-Proofness of Accounting Mechanisms	Sven Seuken#56/5151;David C. Parkes#p/DavidCParkes	https://netecon.seas.harvard.edu/NetEcon11/index11.html
+2011	paper	The Sunk Cost Fallacy in Reverse Auctions	Yu Wu#;Hang Ung#01/8309;Christina Aperjis#01/966	https://netecon.seas.harvard.edu/NetEcon11/index11.html
+2011	paper	Economics of BitTorrent Communities	Ian A. Kash#99/683;John K. Lai#06/9923;Haoqi Zhang#65/7161;Aviv Zohar#92/4269	https://netecon.seas.harvard.edu/NetEcon11/index11.html
+2011	paper	Vanishing Signals: Trading Agent Kills Market Information	Rainer Böhme#52/6295;Jens Grossklags#28/3855	https://netecon.seas.harvard.edu/NetEcon11/index11.html
+2011	paper	Multi-level Revenue Sharing for Viral Marketing	Zeinab Abbassi#73/3856;Vishal Misra#29/6724	https://netecon.seas.harvard.edu/NetEcon11/index11.html
+2011	paper	Prisoner's Dilemma on Graphs with Large Girth	Vahideh H. Manshadi#64/8319;Amin Saberi#28/4017	https://netecon.seas.harvard.edu/NetEcon11/index11.html
+2011	paper	On Global Games of Regime Change in Networks	Munther A. Dahleh#24/2542;Alireza Tahbaz-Salehi#14/6499;John N. Tsitsiklis#00/4563;Spyros I. Zoumpoulis#70/9456	https://netecon.seas.harvard.edu/NetEcon11/index11.html
+2011	paper	Access Point Selection under Emerging Wireless Technologies	Ben-Alexander Cassell#61/8524;Timur Alperovich#32/8573;Michael P. Wellman#w/MichaelPWellman;Brian D. Noble#n/BrianDNoble	https://netecon.seas.harvard.edu/NetEcon11/index11.html
+2011	paper	A Facility Location Problem under Competition	Yonatan Gur#146/0790;Nicolás E. Stier Moses#m/NicolasEStierMoses	https://netecon.seas.harvard.edu/NetEcon11/index11.html
+2011	paper	The Price of Free Spectrum to Heterogeneous Users	Thanh Nguyen#07/6674-1;Hang Zhou#26/3707-4;Randall A. Berry#b/RandallBerry;Michael L. Honig#h/MichaelLHonig;Rakesh Vohra#v/RakeshVVohra	https://netecon.seas.harvard.edu/NetEcon11/index11.html
+2011	paper	Multi-period Optimal Energy Procurement and Demand Responses in Smart Grid with Uncertain Supply	Libin Jiang#69/6623;Steven H. Low#l/StevenHLow	https://netecon.seas.harvard.edu/NetEcon11/index11.html
+2011	paper	Flat Versus Metered Rates, Bundling, and "Bandwidth Hogs"	Papak Nabipay#82/8355;Andrew M. Odlyzko#o/AndrewMOdlyzko;Zhi-Li Zhang#07/5905	https://netecon.seas.harvard.edu/NetEcon11/index11.html
+2011	paper	Enabling Spectrum Sharing in Secondary Market Auctions	Ian A. Kash#99/683;Rohan Murty#16/3580;David C. Parkes#p/DavidCParkes	https://netecon.seas.harvard.edu/NetEcon11/index11.html
+2012	session	Organizers		https://netecon.seas.harvard.edu/NetEcon12/index12.html
+2012	talk	Organizing committee	Ashish Goel [organizer]#g/AshishGoel;Arvind Krishnamurthy [organizer]#k/AKrishnamurthy	https://netecon.seas.harvard.edu/NetEcon12/index12.html
+2012	session	Programme		https://netecon.seas.harvard.edu/NetEcon12/index12.html
+2012	paper	Temporal Rate Limiting: Cloud Elasticity at a Flat Fee	John S. Otto#11/7447;Rade Stanojevic#10/6528;Nikolaos Laoutaris#04/5326	https://netecon.seas.harvard.edu/NetEcon12/index12.html
+2012	paper	Fixed and Market Pricing for Cloud Services	Vineet Abhishek#46/5495;Ian A. Kash#99/683;Peter B. Key#22/3458	https://netecon.seas.harvard.edu/NetEcon12/index12.html
+2012	paper	Simple Sybil-Proof Mechanisms for Multi-Level Marketing	Fabio A. Drucker#13/11344;Lisa Fleischer#20/2997	https://netecon.seas.harvard.edu/NetEcon12/index12.html
+2012	paper	On Incentivizing Caching for P2P-VoD Systems	Weijie Wu#08/9827;Richard T. B. Ma#70/3312;John C. S. Lui#l/JohnCSLui	https://netecon.seas.harvard.edu/NetEcon12/index12.html
+2012	paper	Composition Games for Distributed Systems: The EU Grant Games	Shay Kutten#k/ShayKutten;Ron Lavi#16/1346;Amitabh Trehan#68/3831	https://netecon.seas.harvard.edu/NetEcon12/index12.html
+2012	paper	Sharing the Cost of Backbone Networks: Simplicity vs. Precision	László Gyarmati#35/5916;Michael Sirivianos#92/5463;Nikolaos Laoutaris#04/5326	https://netecon.seas.harvard.edu/NetEcon12/index12.html
+2012	paper	Analysis of Peering Strategy Adoption by Transit Providers in the Internet	Aemen Lodhi#13/11343;Amogh Dhamdhere#24/3998;Constantine Dovrolis#d/ConstantinosDovrolis	https://netecon.seas.harvard.edu/NetEcon12/index12.html
+2012	paper	T4P: Hybrid Interconnection for Cost Reduction	Ignacio Castro#99/11343;Sergey Gorinsky#50/4752	https://netecon.seas.harvard.edu/NetEcon12/index12.html
+2012	paper	Ad Auctions with Data	Hu Fu#74/16-1;Patrick R. Jordan#12/6104;Mohammad Mahdian#23/1799;Uri Nadav#14/5689;Inbal Talgam-Cohen#07/8319;Sergei Vassilvitskii#31/6854	https://netecon.seas.harvard.edu/NetEcon12/index12.html
+2012	paper	An Economic Side-Effect for Prefix Deaggregation	Andra Lutu#31/10646;Marcelo Bagnulo#04/11;Rade Stanojevic#10/6528	https://netecon.seas.harvard.edu/NetEcon12/index12.html
+2012	paper	Truthful Prioritization Schemes for Spectrum Sharing	Victor Shnayder#36/2748;Jeremy Hoon#37/11344;David C. Parkes#p/DavidCParkes;Vikas Kawadia#38/6931	https://netecon.seas.harvard.edu/NetEcon12/index12.html
+2012b	session	Organizers		https://dl.acm.org/toc/sigmetrics/2012/40/2
+2012b	talk	Organizing committee	Patrick Loiseau [organizer]#10/7062	https://dl.acm.org/toc/sigmetrics/2012/40/2
+2012b	session	Papers		https://dl.acm.org/toc/sigmetrics/2012/40/2
+2012b	paper	Comparison of search engines non-neutral and neutral behaviors	Pierre Coucheney#48/5839;Patrick Maillé#44/4683;Bruno Tuffin#t/BrunoTuffin	https://dblp.org/rec/journals/sigmetrics/CoucheneyMT12.html
+2012b	paper	Game theoretic analysis of collusions in nonneutral networks	Manjesh Kumar Hanawal#214/7112;Eitan Altman#a/EitanAltman;Rajesh Sundaresan#82/2194	https://dblp.org/rec/journals/sigmetrics/HanawalAS12.html
+2012b	paper	Guaranteeing user welfare in network service: comparison of two subsidy schemes	Seung Min Yu#39/10261;Seong-Lyun Kim#32/673	https://dblp.org/rec/journals/sigmetrics/YuK12.html
+2012b	paper	Newsvendor model of capacity sharing	Randall Berry#b/RandallBerry;Michael L. Honig#h/MichaelLHonig;Thành Nguyen#07/6674-1;Vijay G. Subramanian#36/3972;Hang Zhou#26/3707-4;Rakesh Vohra#v/RakeshVVohra	https://dblp.org/rec/journals/sigmetrics/BerryHNSZV12.html
+2012b	paper	Price differentiation in the kelly mechanism	Richard T. B. Ma#70/3312;Dah Ming Chiu#24/4603;John C. S. Lui#l/JohnCSLui;Vishal Misra#29/6724;Dan Rubenstein#r/DanRubenstein	https://dblp.org/rec/journals/sigmetrics/MaCLMR12.html
+2012b	paper	The price of tussles: bankrupt in cyberspace?	Zied Ben-Houidi#64/2520;Hélia Pouyllau#10/1701	https://dblp.org/rec/journals/sigmetrics/Ben-HouidiP12.html
+2012b	paper	Peering strategy adoption by transit providers in the internet: a game theoretic approach?	Aemen Lodhi#13/11343;Amogh Dhamdhere#24/3998;Constantine Dovrolis#d/ConstantinosDovrolis	https://dblp.org/rec/journals/sigmetrics/LodhiDD12.html
+2012b	paper	Pricing of insurance policies against cloud storage price rises	Loretta Mastroeni#14/7999;Maurizio Naldi#01/64	https://dblp.org/rec/journals/sigmetrics/MastroeniN12.html
+2012b	paper	ISP vs. ISP+CDN: can ISPs in duopoly profit by introducing CDN services?	Dongmyung Lee#29/2109;Jeonghoon Mo#87/4110;Jinwoo Park#61/1326	https://dblp.org/rec/journals/sigmetrics/LeeMP12.html
+2012b	paper	On greedy network formation	András Gulyás#18/4170;Attila Korösi#43/3942;Dávid Szabó#117/0572;Gergely Biczók#83/2180	https://dblp.org/rec/journals/sigmetrics/GulyasKSB12.html
+2013	session	Organizers		https://netecon.seas.harvard.edu/NetEcon13/index13.html
+2013	talk	Organizing committee	Patrick Loiseau [organizer]#10/7062;David C. Parkes [organizer]#p/DavidCParkes;Jean Walrand [organizer]#w/JeanCWalrand	https://netecon.seas.harvard.edu/NetEcon13/index13.html
+2013	session	Papers		https://netecon.seas.harvard.edu/NetEcon13/index13.html
+2013	paper	MultiDefender security games on networks	Andrew M. Smith#40/6117;Yevgeniy Vorobeychik#70/2217;Joshua Letchford#05/5278	https://dblp.org/rec/journals/sigmetrics/SmithVL14.html
+2013	paper	Quantifying all-to-one network topology robustness under budget constraints	Aron Laszka#54/10042;Assane Gueye#17/6507	https://dblp.org/rec/journals/sigmetrics/LaszkaG14.html
+2013	paper	A game of clicks: economic incentives to fight click fraud in ad networks	Lemonia Dritsoula#95/8195;John Musacchio#54/4692	https://dblp.org/rec/journals/sigmetrics/DritsoulaM14.html
+2013	paper	Demand-Insensitive price relationships in competitive private commons	Emir Kavurmacioglu#146/3474;Murat Alanyali#77/1411;David Starobinski#62/3017	https://dblp.org/rec/journals/sigmetrics/KavurmaciogluAS14.html
+2013	paper	Revenue Models, Price Differentiation and Network Neutrality Implications in the Internet	Costas Courcoubetis#35/5376;Kostas Sdrolias#144/7395;Richard R. Weber#62/4782	https://dblp.org/rec/journals/sigmetrics/CourcoubetisSW14.html
+2013	paper	ISP and CP revenue sharing and content piracy	Jiwon Park#21/6705;Jeonghoon Mo#87/4110	https://dblp.org/rec/journals/sigmetrics/ParkM14.html
+2013	paper	Bayesian social learning with consumer reviews	Bar Ifrach#146/3533;Costis Maglaras#92/4070;Marco Scarsini#33/1892	https://dblp.org/rec/journals/sigmetrics/IfrachMS14.html
+2013	paper	Coordination with local information	Munther A. Dahleh#24/2542;Alireza Tahbaz-Salehi#14/6499;John N. Tsitsiklis#00/4563;Spyros I. Zoumpoulis#70/9456	https://dblp.org/rec/journals/sigmetrics/DahlehTTZ14.html
+2013	paper	Distributed content curation on the web	Zeinab Abbassi#73/3856;Nidhi Hegde#15/6158;Laurent Massoulié#58/4130	https://dblp.org/rec/journals/sigmetrics/AbbassiHM14.html
+2013	paper	Incentive design for heterogeneous user-generated content networks	Jie Xu#37/5126-1;Mihaela van der Schaar#s/MihaelavanderSchaar	https://dblp.org/rec/journals/sigmetrics/XuS14.html
+2013	paper	Bidding with limited statistical knowledge in online auctions	Chong Jiang#25/6267;Carolyn L. Beck#86/1337;R. Srikant#s/RSrikant	https://dblp.org/rec/journals/sigmetrics/JiangBS14.html
+2013	paper	Modeling the value of information granularity in targeted advertising	Swati Rallapalli#46/8573;Qiang Ma#m/QiangMa6;Han Hee Song#52/2373;Mario Baldi#58/874;S. Muthukrishnan#m/SMuthukrishnan;Lili Qiu#54/4031	https://dblp.org/rec/journals/sigmetrics/RallapalliMSBMQ14.html
+2013	paper	SDP: smart data pricing, from theorems to trials	Mung Chiang#61/5309	https://dblp.org/rec/journals/sigmetrics/Chiang14.html
+2013	paper	The economics of the cloud: price competition and congestion	Jonatha Anselmi#98/6095;Danilo Ardagna#13/1991;John C. S. Lui#l/JohnCSLui;Adam Wierman#56/4447;Yunjian Xu#09/3682;Zichao Yang#07/8707	https://dblp.org/rec/journals/sigmetrics/AnselmiALWXY14.html
+2013	paper	Pricing mechanisms for a durable good monopolist	Gerardo Berbeglia#62/7250;Peter Sloan#146/3509;Adrian Vetta#v/AdrianVetta	https://dblp.org/rec/journals/sigmetrics/BerbegliaSV14.html
+2013	paper	Pricing a bestseller: sales and visibility in the marketplace for mobile apps	Bar Ifrach#146/3533;Rameh Johari#146/3543	https://dblp.org/rec/journals/sigmetrics/IfrachJ14.html
+2014	session	Organizers		https://doi.org/10.1145/2695533.2695535
+2014	talk	Organizing committee	John Chuang [organizer]#c/JohnChuang;Patrick Loiseau [organizer]#10/7062	https://doi.org/10.1145/2695533.2695535
+2014	session	Papers		https://doi.org/10.1145/2695533.2695535
+2014	paper	Strategyproof Mechanisms for Purchasing a Shared Resource	Vijay Kamble#81/8355;Jean C. Walrand#w/JeanCWalrand	https://dblp.org/rec/journals/sigmetrics/KambleW14.html
+2014	paper	An Iterative and Truthful MultiUnit Auction Scheme for Coordinated Sharing of Spectrum White Spaces	Saravana Manickam#132/9005;Mahesh K. Marina#71/2142;Sofia Pediaditaki#98/155;Maziar M. Nekovee#92/4513	https://dblp.org/rec/journals/sigmetrics/ManickamMPN14.html
+2014	paper	A General Mechanism Design Methodology for Social Utility Maximization with Linear Constraints	Abhinav Sinha#98/10358;Achilleas Anastasopoulos#65/6441	https://dblp.org/rec/journals/sigmetrics/SinhaA14.html
+2014	paper	Facilitating Adoption of Services with Positive Externalities via Subsidies	Steven Weber#220/6991;Roch Guérin#15/745	https://dblp.org/rec/journals/sigmetrics/WeberG14.html
+2014	paper	Strategic Information Diffusion: Spread vs. Exploit	Amir Ajorlou#31/8132;Ali Jadbabaie#83/3158;Ali Kakhbod#85/5670	https://dblp.org/rec/journals/sigmetrics/AjorlouJK14.html
+2014	paper	Harmonic Influence in Largescale Networks	Daron Acemoglu#20/34;Giacomo Como#27/850;Fabio Fagnani#50/3932;Asuman E. Ozdaglar#35/2875	https://dblp.org/rec/journals/sigmetrics/AcemogluCFO14.html
+2014	paper	Fair, Flexible and Feasible ISP Billing	Vamseedhar Reddyvari Raja#142/5413;Srinivas Shakkottai#03/353;Amogh Dhamdhere#24/3998;K. C. Claffy#68/4966	https://dblp.org/rec/journals/sigmetrics/RajaSDc14.html
+2014	paper	From advertising profits to bandwidth prices: A quantitative methodology for negotiating premium peering	László Gyarmati#35/5916;Nikolaos Laoutaris#04/5326;Kostas Sdrolias#144/7395;Pablo Rodriguez#r/PabloRodriguez;Costas Courcoubetis#35/5376	https://dblp.org/rec/journals/sigmetrics/GyarmatiLSRC14.html
+2014	paper	Advance Reservation Games and the Price of Conservatism	Eran Simhon#145/3186;David Starobinski#62/3017	https://dblp.org/rec/journals/sigmetrics/SimhonS14.html
+2014	paper	Proof of Activity: Extending Bitcoin's Proof of Work via Proof of Stake [Extended Abstract]y	Iddo Bentov#24/508;Charles Lee#67/2412;Alex Mizrahi#147/5358;Meni Rosenfeld#15/10671	https://dblp.org/rec/journals/sigmetrics/BentovLMR14.html
+2014	paper	Network Security and Contagion	Daron Acemoglu#20/34;Azarakhsh Malekian#64/2120;Asuman E. Ozdaglar#35/2875	https://dblp.org/rec/journals/sigmetrics/AcemogluMO14.html
+2014	paper	Differential Privacy as a Tool for Mechanism Design in Large Systems	Aaron Roth#80/3311	https://dblp.org/rec/journals/sigmetrics/Roth14.html
+2014	paper	Dynamic Exchange of Communication Services	Leonidas Georgiadis#13/55;George Iosifidis#80/7475;Leandros Tassiulas#03/3843	https://dblp.org/rec/journals/sigmetrics/GeorgiadisIT14.html
+2014	paper	Generalizing Deferred Acceptance Auctions to Allow Multiple Relinquishment Options	Eiichiro Kazumori#49/5845	https://dblp.org/rec/journals/sigmetrics/Kazumori14.html
+2014	paper	A Game of Uncoordinated Sharing of Private Spectrum Commons	Ashraf Al Daoud#23/144;George Kesidis#79/5571;Jörg Liebeherr#l/JLiebeherr	https://dblp.org/rec/journals/sigmetrics/DaoudKL14.html
+2014	paper	Quid Pro Quo: Reducing Peak Traffic Costs with (Subscriber) Price Incentives	Konstantinos Poularakis#119/2595;Ioannis Pefkianakis#01/7553;Jaideep Chandrashekar#13/806;Leandros Tassiulas#03/3843	https://dblp.org/rec/journals/sigmetrics/PoularakisPCT14.html
+2014	paper	Network NonNeutrality on the Internet: Content Provision Under a Subscription Revenue Model	Mohammad Hassan Lotfi#134/9759;George Kesidis#79/5571;Saswati Sarkar#34/4059	https://dblp.org/rec/journals/sigmetrics/LotfiKS14.html
+2015	session	Organizers		https://www.sigmetrics.org/sigmetrics2015/workshops.shtml
+2015	talk	Organizing committee	Patrick Loiseau [organizer]#10/7062;Aaron Roth [organizer]#449/6909;Adam Wierman [organizer]#56/4447	https://www.sigmetrics.org/sigmetrics2015/workshops.shtml
+2015	session	Papers		https://www.sigmetrics.org/sigmetrics2015/workshops.shtml
+2015	paper	Impact of Content Delivery Networks on Service and Content Innovation	Patrick Maillé#44/4683;Bruno Tuffin#t/BrunoTuffin	https://dblp.org/rec/journals/sigmetrics/MailleT15.html
+2015	paper	The Population Dynamics of Websites: [Extended Abstract]	Kartik Ahuja#154/3619;Simpson Zhang#135/6032;Mihaela van der Schaar#s/MihaelavanderSchaar	https://dblp.org/rec/journals/sigmetrics/AhujaZS15.html
+2015	paper	Parametric Prediction from Parametric Agents?	Yuan Luo#90/6959-5;Nihar B. Shah#74/7113;Jianwei Huang#77/623-1;Jean C. Walrand#w/JeanCWalrand	https://dblp.org/rec/journals/sigmetrics/LuoSHW15.html
+2015	paper	Privacy-Constrained Network Formation	Daron Acemoglu#20/34;Ali Makhdoumi#133/8554;Azarakhsh Malekian#64/2120;Asuman E. Ozdaglar#35/2875	https://dblp.org/rec/journals/sigmetrics/AcemogluMMO15.html
+2015	paper	The Network Effect of Privacy Choices	Arthi Ramachandran#26/10787;Augustin Chaintreau#49/5532	https://dblp.org/rec/journals/sigmetrics/RamachandranC15.html
+2015	paper	Choice-based Pricing for User-Provided Connectivity?	Mohammad Hadi Afrasiabi#19/10270;Roch Guérin#15/745	https://dblp.org/rec/journals/sigmetrics/AfrasiabiG15.html
+2015	paper	Playing the Wrong Game: Smoothness Bounds for Congestion Games with Behavioral Biases	Reshef Meir#24/5865;David C. Parkes#p/DavidCParkes	https://dblp.org/rec/journals/sigmetrics/MeirP15.html
+2015	paper	Convergence to Strong Equilibrium in Network Design Games	Michal Feldman#43/1464;Ophir Friedler#144/4634	https://dblp.org/rec/journals/sigmetrics/FeldmanF15.html
+2015	paper	Core Stable Algorithms for Coalition Games with Complementarities and Peer Effects	Mikael Touati#168/0532;Rachid El Azouzi#71/4360;Marceau Coupechoux#79/5633;Eitan Altman#a/EitanAltman;Jean-Marc Kelif#19/6234	https://dblp.org/rec/journals/sigmetrics/TouatiACAK15a.html
+2015	paper	Revenue Maximization for Cloud Computing Services	Cinar Kilcioglu#172/0783;Costis Maglaras#92/4070	https://dblp.org/rec/journals/sigmetrics/KilciogluM15.html
+2015	paper	Dynamic Coordination Mechanisms: [Extended Abstract]	Janardhan Kulkarni#54/1978;Vahab S. Mirrokni#m/VahabSMirrokni	https://dblp.org/rec/journals/sigmetrics/KulkarniM15.html
+2015	paper	Sequential Contracts for Uncertain Electricity Resources	Hamidreza Tavafoghi#140/7426;Demosthenis Teneketzis#40/1496	https://dblp.org/rec/journals/sigmetrics/TavafoghiT15.html
+2015	paper	On the Impact of Sharing Information in Advance Reservation Systems	Eran Simhon#145/3186;David Starobinski#62/3017	https://dblp.org/rec/journals/sigmetrics/SimhonS15.html
+2015	paper	Personalized Payments for Storage-as-a-Service	Sofia Ceppi#88/7498;Ian A. Kash#99/683	https://dblp.org/rec/journals/sigmetrics/CeppiK15.html
+2015	paper	Modeling and Analysis of Collaborative Consumption in Peer-to-Peer Car Sharing	Saif Benjaafar#03/804;Guangwen Kong#128/1112;Xiang Li#40/1491	https://dblp.org/rec/journals/sigmetrics/BenjaafarKL15.html
+2016	session	Organizers		https://www.sigmetrics.org/sigmetrics2016/workshops.html
+2016	talk	Organizing committee	Moshe Babaioff [organizer]#b/MosheBabaioff;Vishal Misra [organizer]#29/6724	https://www.sigmetrics.org/sigmetrics2016/workshops.html
+2016	session	Papers		https://www.sigmetrics.org/sigmetrics2016/workshops.html
+2016	paper	Online Budgeted Truthful Matching	Rahul Vaze#80/5048;Marceau Coupechoux#79/5633	https://dblp.org/rec/journals/sigmetrics/VazeC16.html
+2016	paper	Competitive Rumor Spread in Social Networks	Yongwhan Lim#07/8653;Asuman E. Ozdaglar#35/2875;Alexander Teytelboym#122/4486	https://dblp.org/rec/journals/sigmetrics/LimOT16.html
+2016	paper	Network Formation of Coalition Loyalty Programs	Arpit Goel#05/10259-1;Vijay Kamble#81/8355;Siddhartha Banerjee#88/9184;Ashish Goel#g/AshishGoel	https://dblp.org/rec/journals/sigmetrics/GoelKBG16.html
+2016	paper	Two-Stage Game Theoretic Modelling of Airline Frequency and Fare Competition	Reed Harder#179/3004;Vikrant Vaze#122/4864	https://dblp.org/rec/journals/sigmetrics/HarderV16.html
+2016	paper	The Superposition-Traffic Game	Ashish Ranjan Hota#143/0666;Harsha Honnappa#19/6913;Shreyas Sundaram#51/3744	https://dblp.org/rec/journals/sigmetrics/HotaHS16.html
+2016	paper	Timelines are Publisher-Driven Caches: Analyzing and Shaping Timeline Networks	Alexandre Reiffers-Masson#139/0722;Eduardo M. Hargreaves#27/9959;Eitan Altman#a/EitanAltman;Wouter Caarls#16/2645;Daniel S. Menasché#44/4915	https://dblp.org/rec/journals/sigmetrics/Reiffers-Masson16.html
+2016	paper	A simulation framework for uneconomic virtual bidding in day-ahead electricity markets: Short talk	Yuquan Shan#150/6375;Chiara Lo Prete#139/4319;George Kesidis#79/5571;David J. Miller#66/3061-1	https://dblp.org/rec/journals/sigmetrics/ShanPKM16.html
+2016	paper	Search (Non-)Neutrality and Impact on Innovation: Short talk	Pierre L'Ecuyer#86/984;Patrick Maillé#44/4683;Nicolás E. Stier Moses#m/NicolasEStierMoses;Bruno Tuffin#t/BrunoTuffin	https://dblp.org/rec/journals/sigmetrics/LEcuyerMMT16.html
+2016	paper	Pricing for Sharing Economy with Reputation	Qian Ma#49/3103-2;Jianwei Huang#77/623-1;Tamer Basar#b/TamerBasar;Ji Liu#51/4433-1;Xudong Chen#24/2948-2	https://dblp.org/rec/journals/sigmetrics/MaHBLC16.html
+2016	paper	Pricing for a Hybrid Delivery Model of Video Streaming	Jean-Charles Grégoire#90/1766;Angèle M. Hamel#60/1797;D. Marc Kilgour#18/3612	https://dblp.org/rec/journals/sigmetrics/GregoireHK16.html
+2016	paper	Internet Service Providers vs. Over-the-Top Companies: Friends or Foes? - Short talk	Angelos Antonopoulos#60/8280-1;Chiara Perillo#192/1520;Christos V. Verikoukis#18/466	https://dblp.org/rec/journals/sigmetrics/AntonopoulosPV16.html
+2016	paper	How Much is Your Attention Worth?: Analysis of Prices in LinkedIn Advertising Network - Short talk	Chaolun Xia#40/8101;Saikat Guha#42/5459-2;S. Muthukrishnan#m/SMuthukrishnan	https://dblp.org/rec/journals/sigmetrics/XiaGM16.html
+2016	paper	Performance of a fixed reward incentive scheme for two-hop DTNs with competing relays: Short talk	Thi Thu Hang Nguyen#94/1738;Olivier Brun#15/4864;Balakrishna J. Prabhu#74/9061	https://dblp.org/rec/journals/sigmetrics/NguyenBP16.html
+2017	session	Organizers		https://doi.org/10.1145/3106723
+2017	talk	Organizing committee	Vincent Conitzer [organizer]#c/VincentConitzer;Roch Guérin [organizer]#15/745	https://doi.org/10.1145/3106723
+2017	session	Papers		https://doi.org/10.1145/3106723
+2017	paper	Spatial Pricing in Ride-Sharing Networks	Kostas Bimpikis#65/8821;Ozan Candogan#17/8147;Daniela Sabán#12/8045	https://dblp.org/rec/conf/sigecom/BimpikisCS17.html
+2017	paper	Drivers, riders and service providers: the impact of the sharing economy on mobility	Saif Benjaafar#03/804;Harald Bernhard#206/4637;Costas Courcoubetis#35/5376	https://dblp.org/rec/conf/sigecom/BenjaafarBC17.html
+2017	paper	A distributed mechanism for public goods allocation with dynamic learning guarantees	Abhinav Sinha#98/10358;Achilleas Anastasopoulos#65/6441	https://dblp.org/rec/conf/sigecom/SinhaA17.html
+2017	paper	Participation incentives on a wireless random access erasure collision channel	Vasilis Gkatzelis#72/7609;Steven Weber#220/6991	https://dblp.org/rec/conf/sigecom/GkatzelisW17.html
+2017	paper	Simple pricing schemes for the cloud	Ian A. Kash#99/683;Peter B. Key#22/3458;Warut Suksompong#151/8696	https://dblp.org/rec/conf/sigecom/KashKS17.html
+2017	paper	A contract-theoretic design of mobile data plan with time flexibility	Zhiyuan Wang#32/3351-4;Lin Gao#92/2834-1;Jianwei Huang#77/623-1	https://dblp.org/rec/conf/sigecom/WangGH17.html
+2017	paper	Designing cyber insurance policies in the presence of security interdependence	Mohammad Mahdi Khalili#159/2163-1;Parinaz Naghizadeh#122/6031;Mingyan Liu#97/5725	https://dblp.org/rec/conf/sigecom/KhaliliNL17.html
+2017	paper	Learning context-dependent preferences from raw data	Alexander Peysakhovich#147/5920;Johan Ugander#13/10542	https://dblp.org/rec/conf/sigecom/PeysakhovichU17.html
+2017	paper	A cooperative game-theoretic approach to quantify the value of personal data in networks	Michela Chessa#130/9961;Patrick Loiseau#10/7062	https://dblp.org/rec/conf/sigecom/ChessaL17.html
+2017	paper	Pricing social goods	Alon Eden#157/6064;Tomer Ezra#200/8166;Michal Feldman#43/1464	https://dblp.org/rec/conf/sigecom/EdenEF17.html
+2017	paper	Quantifying the benefits of infrastructure sharing	Matthew Andrews#a/MatthewAndrews;Milan Bradonjic#29/5448;Iraj Saniee#45/170	https://dblp.org/rec/conf/sigecom/AndrewsBS17.html
+2017	paper	Dynamic policies for cooperative networked systems	George Iosifidis#80/7475;Leandros Tassiulas#03/3843	https://dblp.org/rec/conf/sigecom/IosifidisT17.html
+2018	session	Organizers		https://doi.org/10.1145/3230654
+2018	talk	Organizing committee	Ian A. Kash [organizer]#99/683;John C. S. Lui [organizer]#l/JohnCSLui	https://doi.org/10.1145/3230654
+2018	session	Papers		https://doi.org/10.1145/3230654
+2018	paper	Are Data Caps Reasonable?	Scott Jordan#82/2941	https://dblp.org/rec/conf/netecon/Jordan18.html
+2018	paper	Watch Ads, Earn Data: Economics of Mobile Data Rewards	Haoran Yu#121/0376-1;Ermin Wei#15/9188;Randall Berry#b/RandallBerry	https://dblp.org/rec/conf/netecon/YuWB18.html
+2018	paper	A Winners-Take-All Incentive Mechanism for Crowd-Powered Systems	Pengfei Jiang#46/9182-1;Weina Wang#88/2200;Yao Zhou#19/8104-3;Jingrui He#34/2685;Lei Ying#27/4818	https://dblp.org/rec/conf/netecon/JiangWZHY18.html
+2018	paper	Relating Metric Distortion and Fairness of Social Choice Rules	Ashish Goel#g/AshishGoel;Reyna Hulett#200/3065;Anilesh K. Krishnaswamy#147/5884	https://dblp.org/rec/conf/netecon/GoelHK18.html
+2018	paper	Disaggregating User Evaluations Using the Shapley Value	Matthias Feldotto#135/3122;Claus-Jochen Haake#45/4199;Alexander Skopalik#73/36;Nadja Stroh-Maraun#214/1763	https://dblp.org/rec/conf/netecon/FeldottoHSS18.html
+2018	paper	Optimal pricing for a peer-to-peer sharing platform under network externalities	Yunpeng Li#82/3013-7;Costas Courcoubetis#35/5376;Lingjie Duan#65/7661;Richard R. Weber#62/4782	https://dblp.org/rec/conf/netecon/LiCDW18.html
+2018	paper	Diffusion in Random Networks: Impact of Degree Distribution	Vahideh H. Manshadi#64/8319;Sidhant Misra#15/7818;Scott Rodilitz#232/9406	https://dblp.org/rec/conf/netecon/ManshadiMR18.html
+2018	paper	Social Learning from Online Reviews with Product Choice	Stefano Vaccari#05/1782;Costis Maglaras#92/4070;Marco Scarsini#33/1892	https://dblp.org/rec/conf/netecon/VaccariMS18.html
+2018	paper	Economics of UAV-provided Mobile Services	Xuehe Wang#133/3344;Lingjie Duan#65/7661	https://dblp.org/rec/conf/netecon/WangD18.html
+2018	paper	Signaling in Online Retail: Efficacy of Public Signals	David Lingenbrink#167/5339;Krishnamurthy Iyer#38/8177	https://dblp.org/rec/conf/netecon/LingenbrinkI18.html
+2019	session	Organizers		https://doi.org/10.1145/3338506
+2019	talk	Organizing committee	Brendan Lucier [organizer]#09/6191;Bary S. R. Pradelski [organizer]#46/11488;Bruno Tuffin [organizer]#t/BrunoTuffin	https://doi.org/10.1145/3338506
+2019	session	Papers		https://doi.org/10.1145/3338506
+2019	paper	On the Cluster Admission Problem for Cloud Computing	Ludwig Dierks#218/5625;Ian A. Kash#99/683;Sven Seuken#56/5151	https://dblp.org/rec/conf/netecon/DierksKS19.html
+2019	paper	A characterization of cooperation in dynamic network games	Caleb M. Koch#245/6318;Alain Rossier#245/6341	https://dblp.org/rec/conf/netecon/KochR19.html
+2019	paper	Max-min greedy matching	Alon Eden#157/6064;Uriel Feige#f/UrielFeige;Michal Feldman#43/1464	https://dblp.org/rec/conf/netecon/EdenFF19.html
+2019	paper	Computing optimal taxes in atomic congestion games	Rahul Chandan#223/4156;Dario Paccagnan#175/9343;Bryce L. Ferguson#245/6323;Jason R. Marden#66/4627	https://dblp.org/rec/conf/netecon/ChandanPFM19.html
+2019	paper	Social learning with questions	Shih-Tang Su#150/6276;Vijay G. Subramanian#36/3972;Grant Schoenebeck#21/1633	https://dblp.org/rec/conf/netecon/SuSS19.html
+2019	paper	Cost per action constrained auctions	Benjamin Heymann#193/0427	https://dblp.org/rec/conf/netecon/Heymann19.html
+2019	paper	Data markets with dynamic arrival of buyers and sellers	Dmitry Moor#143/0794	https://dblp.org/rec/conf/netecon/Moor19.html
+2019	paper	Managing adoption under network effects	Mehrnaz Amjadi#218/6105;Vijay Kamble#81/8355;Theja Tulabandhula#53/2762	https://dblp.org/rec/conf/netecon/AmjadiKT19.html
+2019	paper	Incentivizing effort in interdependent security games using resource pooling	Mohammad Mahdi Khalili#159/2163-1;Xueru Zhang#51/8761;Mingyan Liu#97/5725	https://dblp.org/rec/conf/netecon/KhaliliZL19a.html
+2019	paper	Contract design for purchasing private data using a biased differentially private algorithm	Mohammad Mahdi Khalili#159/2163-1;Xueru Zhang#51/8761;Mingyan Liu#97/5725	https://dblp.org/rec/conf/netecon/KhaliliZL19.html
+2020	session	Organizers		https://people.iiis.tsinghua.edu.cn/~huang/netecon20/
+2020	talk	Organizing committee	Grant Schoenebeck [organizer]#21/1633;Heinrich H. Nax [organizer]#143/5993;Longbo Huang [organizer]#79/7077	https://people.iiis.tsinghua.edu.cn/~huang/netecon20/
+2020	session	Programme		https://people.iiis.tsinghua.edu.cn/~huang/netecon20/
+2020	paper	Learning Opinions in Social Networks	Vincent Conitzer#c/VincentConitzer;Debmalya Panigrahi#81/6547;Hanrui Zhang#168/8847	https://people.iiis.tsinghua.edu.cn/~huang/netecon20/
+2020	paper	Towards Data Auctions with Externalities	Anish Agarwal#161/9973;Munther A. Dahleh#24/2542;Thibaut Horel#126/4651;Maryann Rui#261/3023	https://people.iiis.tsinghua.edu.cn/~huang/netecon20/
+2020	paper	A Closed-Loop Framework for Inference, Prediction and Control of SIR Epidemics on Networks	Ashish R. Hota#143/0666;Jaydeep Godbole#268/6605;Sanket Kumar Singh#190/1689;Philip E. Paré#157/9152	https://people.iiis.tsinghua.edu.cn/~huang/netecon20/

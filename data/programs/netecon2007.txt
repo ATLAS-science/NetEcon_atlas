@@ -1,0 +1,16 @@
+# NetEcon 2007 (2nd NetEcon), held with EC 2007
+# source: https://netecon.seas.harvard.edu/NetEcon07/index07.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Daniel Grosu {Daniel Grosu Dblpgxdanielgrosu} [organizer]; Ratul Mahajan {Ratul Mahajan Dblpibxgdch} [organizer]; Rahul Sami {Rahul Sami Dblpcaxcagj} [organizer]
+@session Programme | 
+An Economically Principled Generative Model of AS Graph Connectivity | Jacomo Corbo {Jacomo Corbo Dblpfcxfacf}; Shaili Jain {Shaili Jain Dblpddxgjjc}; Michael Mitzenmacher {Michael Mitzenmacher Dblphexidi}; David C. Parkes {David C. Parkes Dblppxdavidcparkes}
+Economics of Overlay Networks: An Industrial Organization Perspective on Network Economics | Peyman Faratin {Peyman Faratin Dblpbgxgcga}
+A Pluralist Approach to Interdomain Communication Security | Ioannis C. Avramopoulos {Ioannis C. Avramopoulos Dblpeaxfdgd}; Jennifer Rexford {Jennifer Rexford Dblprxjenniferrexford}
+On the Impact of P2P Incentive Mechanisms on User Behavior | Manaf Zghaibeh {Manaf Zghaibeh Dblpjcxddjb}; Kostas G. Anagnostakis {Kostas G. Anagnostakis Dblpgaxhaai}
+BitStore: An Incentive-Compatible Solution for Blocked Downloads in BitTorrent | Anirudh Ramachandran {Anirudh Ramachandran Dblpeaxcfch}; Atish Das Sarma {Atish Das Sarma Dblpegxeiii}; Nick Feamster {Nick Feamster Dblpihxiea}
+Boycotting and Extorting Nodes in an Internetwork | Dave Levin {Dave Levin Dblpadxgeci}; Adam Bender {Adam Bender Dblpdhxcccb}; Cristian Lumezanu {Cristian Lumezanu Dblpcdxdjja}; Neil Spring {Neil Spring Dblpsxneiltspring}; Bobby Bhattacharjee {Bobby Bhattacharjee Dblpbxbobbybhattacharjee}
+Automated Design of Near Optimal Auctions for Real Life | Yuri Rabinovich {Yuri Rabinovich Dblpigxfbaj}; Amir Ronen {Amir Ronen Dblpejxdbjd}
+Truthful Polynomial Time Optimal Welfare Keyword Auctions with Budget Constraints | Elan Pavlov {Elan Pavlov Dblpibxicg}
+A Decentralized Auction Framework to Promote Efficient Resource Allocation in Open Computational Grids | Laura Kang {Laura Kang Dblpeaxbeae}; David C. Parkes {David C. Parkes Dblppxdavidcparkes}
+Efficient Topologies in Network Routing Games | Amir Epstein {Amir Epstein Dblphaxbede}; Michal Feldman {Michal Feldman Dblpedxbege}; Yishay Mansour {Yishay Mansour Dblpmxyishaymansour}

@@ -1,0 +1,16 @@
+# NetEcon 2018 (13th NetEcon), held with SIGMETRICS 2018
+# source: https://doi.org/10.1145/3230654; https://dblp.org/rec/conf/netecon/Jordan18.html; https://dblp.org/rec/conf/netecon/YuWB18.html; https://dblp.org/rec/conf/netecon/JiangWZHY18.html; https://dblp.org/rec/conf/netecon/GoelHK18.html; https://dblp.org/rec/conf/netecon/FeldottoHSS18.html; https://dblp.org/rec/conf/netecon/LiCDW18.html; https://dblp.org/rec/conf/netecon/ManshadiMR18.html; https://dblp.org/rec/conf/netecon/VaccariMS18.html; https://dblp.org/rec/conf/netecon/WangD18.html; https://dblp.org/rec/conf/netecon/LingenbrinkI18.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Ian A. Kash {Ian A. Kash Dblpjjxgid} [organizer]; John C. S. Lui {John C. S. Lui Dblplxjohncslui} [organizer]
+@session Papers | 
+Are Data Caps Reasonable? | Scott Jordan {Scott Jordan Dblpicxcjeb}
+Watch Ads, Earn Data: Economics of Mobile Data Rewards | Haoran Yu {Haoran Yu Dblpbcbxadhgyb}; Ermin Wei {Ermin Wei Dblpbfxjbii}; Randall Berry {Randall Berry Dblpbxrandallberry}
+A Winners-Take-All Incentive Mechanism for Crowd-Powered Systems | Pengfei Jiang {Pengfei Jiang Dblpegxjbicyb}; Weina Wang {Weina Wang Dblpiixccaa}; Yao Zhou {Yao Zhou Dblpbjxibaeyd}; Jingrui He {Jingrui He Dblpdexcgif}; Lei Ying {Lei Ying Dblpchxeibi}
+Relating Metric Distortion and Fairness of Social Choice Rules | Ashish Goel {Ashish Goel Dblpgxashishgoel}; Reyna Hulett {Reyna Hulett Dblpcaaxdagf}; Anilesh K. Krishnaswamy {Anilesh K. Krishnaswamy Dblpbehxfiie}
+Disaggregating User Evaluations Using the Shapley Value | Matthias Feldotto {Matthias Feldotto Dblpbdfxdbcc}; Claus-Jochen Haake {Claus-Jochen Haake Dblpefxebjj}; Alexander Skopalik {Alexander Skopalik Dblphdxdg}; Nadja Stroh-Maraun {Nadja Stroh-Maraun Dblpcbexbhgd}
+Optimal pricing for a peer-to-peer sharing platform under network externalities | Yunpeng Li {Yunpeng Li Dblpicxdabdyh}; Costas Courcoubetis {Costas Courcoubetis Dblpdfxfdhg}; Lingjie Duan {Lingjie Duan Dblpgfxhggb}; Richard R. Weber {Richard R. Weber Dblpgcxehic}
+Diffusion in Random Networks: Impact of Degree Distribution | Vahideh H. Manshadi {Vahideh H. Manshadi Dblpgexidbj}; Sidhant Misra {Sidhant Misra Dblpbfxhibi}; Scott Rodilitz {Scott Rodilitz Dblpcdcxjeag}
+Social Learning from Online Reviews with Product Choice | Stefano Vaccari {Stefano Vaccari Dblpafxbhic}; Costis Maglaras {Costis Maglaras Dblpjcxeaha}; Marco Scarsini {Marco Scarsini Dblpddxbijc}
+Economics of UAV-provided Mobile Services | Xuehe Wang {Xuehe Wang Dblpbddxddee}; Lingjie Duan {Lingjie Duan Dblpgfxhggb}
+Signaling in Online Retail: Efficacy of Public Signals | David Lingenbrink {David Lingenbrink Dblpbghxfddj}; Krishnamurthy Iyer {Krishnamurthy Iyer Dblpdixibhh}

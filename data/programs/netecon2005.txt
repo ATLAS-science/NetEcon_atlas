@@ -1,0 +1,17 @@
+# NetEcon 2005, held with SIGCOMM 2005
+# source: https://doi.org/10.1145/1080192; https://dblp.org/rec/conf/sigcomm/0001CGY05.html; https://dblp.org/rec/conf/sigcomm/NgBCSV05.html; https://dblp.org/rec/conf/sigcomm/RolliC0S05.html; https://dblp.org/rec/conf/sigcomm/AndradeMLWR05.html; https://dblp.org/rec/conf/sigcomm/JunA05.html; https://dblp.org/rec/conf/sigcomm/SanghaviH05.html; https://dblp.org/rec/conf/sigcomm/ChengF05.html; https://dblp.org/rec/conf/sigcomm/BhattacharjeeG05.html; https://dblp.org/rec/conf/sigcomm/WalshS05.html; https://dblp.org/rec/conf/sigcomm/JurcaF05.html; https://dblp.org/rec/conf/sigcomm/GhoseIS05.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Eric J. Friedman {Eric J. Friedman Dblpfxericjfriedman} [organizer]; Emin Gün Sirer {Emin Gün Sirer Dblpsxemingunsirer} [organizer]
+@session Papers | 
+Self-recharging virtual currency | David Irwin {David Irwin Dblpcixhgayb}; Jeffrey S. Chase {Jeffrey S. Chase Dblpcxjschase}; Laura E. Grit {Laura E. Grit Dblphhxbdib}; Aydan R. Yumerefendi {Aydan R. Yumerefendi Dblphfxgfeb}
+Addressing strategic behavior in a deployed microeconomic resource allocator | Chaki Ng {Chaki Ng Dblpiaxbdga}; Philip Buonadonna {Philip Buonadonna Dblpdaxecgh}; Brent N. Chun {Brent N. Chun Dblpcxbrentnchun}; Alex C. Snoeren {Alex C. Snoeren Dblpsxalexcsnoeren}; Amin Vahdat {Amin Vahdat Dblpvxaminvahdat}
+An asynchronous and secure ascending peer-to-peer auction | Daniel Rolli {Daniel Rolli Dblpbbxbfjd}; Michael Conrad {Michael Conrad Dblpdixfibb}; Dirk Neumann {Dirk Neumann Dblpjaxbeab}; Christoph Sorge {Christoph Sorge Dblpdfxcgg}
+Influences on cooperation in BitTorrent communities | Nazareno Andrade {Nazareno Andrade Dblpbexbafe}; Miranda Mowbray {Miranda Mowbray Dblpgexecid}; Aliandro Lima {Aliandro Lima Dblpggxgbfa}; Gustavo Wagner {Gustavo Wagner Dblpfcxchga}; Matei Ripeanu {Matei Ripeanu Dblpjdxce}
+Incentives in BitTorrent induce free riding | Seung Jun {Seung Jun Dblpdjxffhh}; Mustaque Ahamad {Mustaque Ahamad Dblphdxdbgc}
+A new mechanism for the free-rider problem | Sujay Sanghavi {Sujay Sanghavi Dblpgjxejbb}; Bruce E. Hajek {Bruce E. Hajek Dblphxbruceehajek}
+Sybilproof reputation mechanisms | Alice Cheng {Alice Cheng Dblpbfixifdc}; Eric Friedman {Eric Friedman Dblpabxehde}
+Avoiding ballot stuffing in eBay-like reputation systems | Rajat Bhattacharjee {Rajat Bhattacharjee Dblpjfxgehd}; Ashish Goel {Ashish Goel Dblpgxashishgoel}
+Fighting peer-to-peer SPAM and decoys with object reputation | Kevin Walsh {Kevin Walsh Dblpfaxfggbyb}; Emin Gün Sirer {Emin Gün Sirer Dblpsxemingunsirer}
+Reputation-based pricing of P2P services | Radu Jurca {Radu Jurca Dblpdjxdceh}; Boi Faltings {Boi Faltings Dblpfxboifaltings}
+Reputation premiums in electronic peer-to-peer markets: analyzing textual feedback and network structure | Anindya Ghose {Anindya Ghose Dblpfdxcgca}; Panagiotis G. Ipeirotis {Panagiotis G. Ipeirotis Dblpdjxjig}; Arun Sundararajan {Arun Sundararajan Dblpebxcfhh}

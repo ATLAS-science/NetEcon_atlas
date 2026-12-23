@@ -1,0 +1,19 @@
+# One row per edition of NetEcon (W-PIN). Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2005	0	sigcomm	August 22, 2005	Philadelphia, PA, USA	https://doi.org/10.1145/1080192
+2	2006	1	ec	June 11, 2006	Ann Arbor, MI, USA	https://netecon.seas.harvard.edu/NetEcon06/index06.html
+3	2007	2	ec	June 11, 2007	San Diego, CA, USA	https://netecon.seas.harvard.edu/NetEcon07/index07.html
+4	2008	3	sigcomm	August 22, 2008	Seattle, WA, USA	https://doi.org/10.1145/1403027
+5	2009	4	ec	July 7, 2009	Stanford, CA, USA	https://netecon.seas.harvard.edu/NetEcon09/index09.html
+6	2010	5	osdi	October 3, 2010	Vancouver, Canada	https://doi.org/10.1145/1879082
+7	2011	6	ec	June 6, 2011	San Jose, CA, USA	https://netecon.seas.harvard.edu/NetEcon11/index11.html
+8	2012	7	infocom	March 30, 2012	Orlando, FL, USA	https://netecon.seas.harvard.edu/NetEcon12/index12.html
+9	2012	0	sigmetrics	June 11, 2012	London, UK	https://dl.acm.org/toc/sigmetrics/2012/40/2
+10	2013	8	sigmetrics	June 21, 2013	Pittsburgh, PA, USA	https://netecon.seas.harvard.edu/NetEcon13/index13.html
+11	2014	9	sigmetrics	June 16, 2014	Austin, TX, USA	https://doi.org/10.1145/2695533.2695535
+12	2015	10	sigmetrics	June 15-19, 2015	Portland, OR, USA	https://www.sigmetrics.org/sigmetrics2015/workshops.shtml
+13	2016	11	sigmetrics	June 14, 2016	Antibes Juan-les-Pins, France	https://www.sigmetrics.org/sigmetrics2016/workshops.html
+14	2017	12	ec	June 27, 2017	Cambridge, MA, USA	https://doi.org/10.1145/3106723
+15	2018	13	sigmetrics	June 18, 2018	Irvine, CA, USA	https://doi.org/10.1145/3230654
+16	2019	14	sigmetrics	June 28, 2019	Phoenix, AZ, USA	https://doi.org/10.1145/3338506
+17	2020	15	ec	July 24, 2020	online	https://people.iiis.tsinghua.edu.cn/~huang/netecon20/

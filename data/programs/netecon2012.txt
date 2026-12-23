@@ -1,0 +1,17 @@
+# NetEcon 2012 (7th NetEcon), held with INFOCOM 2012
+# source: https://netecon.seas.harvard.edu/NetEcon12/index12.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Ashish Goel {Ashish Goel Dblpgxashishgoel} [organizer]; Arvind Krishnamurthy {Arvind Krishnamurthy Dblpkxakrishnamurthy} [organizer]
+@session Programme | 
+Temporal Rate Limiting: Cloud Elasticity at a Flat Fee | John S. Otto {John S. Otto Dblpbbxheeh}; Rade Stanojevic {Rade Stanojevic Dblpbaxgfci}; Nikolaos Laoutaris {Nikolaos Laoutaris Dblpaexfdcg}
+Fixed and Market Pricing for Cloud Services | Vineet Abhishek {Vineet Abhishek Dblpegxfejf}; Ian A. Kash {Ian A. Kash Dblpjjxgid}; Peter B. Key {Peter B. Key Dblpccxdefi}
+Simple Sybil-Proof Mechanisms for Multi-Level Marketing | Fabio A. Drucker {Fabio A. Drucker Dblpbdxbbdee}; Lisa Fleischer {Lisa Fleischer Dblpcaxcjjh}
+On Incentivizing Caching for P2P-VoD Systems | Weijie Wu {Weijie Wu Dblpaixjich}; Richard T. B. Ma {Richard T. B. Ma Dblphaxddbc}; John C. S. Lui {John C. S. Lui Dblplxjohncslui}
+Composition Games for Distributed Systems: The EU Grant Games | Shay Kutten {Shay Kutten Dblpkxshaykutten}; Ron Lavi {Ron Lavi Dblpbgxbdeg}; Amitabh Trehan {Amitabh Trehan Dblpgixdidb}
+Sharing the Cost of Backbone Networks: Simplicity vs. Precision | László Gyarmati {László Gyarmati Dblpdfxfjbg}; Michael Sirivianos {Michael Sirivianos Dblpjcxfegd}; Nikolaos Laoutaris {Nikolaos Laoutaris Dblpaexfdcg}
+Analysis of Peering Strategy Adoption by Transit Providers in the Internet | Aemen Lodhi {Aemen Lodhi Dblpbdxbbded}; Amogh Dhamdhere {Amogh Dhamdhere Dblpcexdjji}; Constantine Dovrolis {Constantine Dovrolis Dblpdxconstantinosdovrolis}
+T4P: Hybrid Interconnection for Cost Reduction | Ignacio Castro {Ignacio Castro Dblpjjxbbded}; Sergey Gorinsky {Sergey Gorinsky Dblpfaxehfc}
+Ad Auctions with Data | Hu Fu {Hu Fu Dblphexbgyb}; Patrick R. Jordan {Patrick R. Jordan Dblpbcxgbae}; Mohammad Mahdian {Mohammad Mahdian Dblpcdxbhjj}; Uri Nadav {Uri Nadav Dblpbexfgij}; Inbal Talgam-Cohen {Inbal Talgam-Cohen Dblpahxidbj}; Sergei Vassilvitskii {Sergei Vassilvitskii Dblpdbxgife}
+An Economic Side-Effect for Prefix Deaggregation | Andra Lutu {Andra Lutu Dblpdbxbageg}; Marcelo Bagnulo {Marcelo Bagnulo Dblpaexbb}; Rade Stanojevic {Rade Stanojevic Dblpbaxgfci}
+Truthful Prioritization Schemes for Spectrum Sharing | Victor Shnayder {Victor Shnayder Dblpdgxchei}; Jeremy Hoon {Jeremy Hoon Dblpdhxbbdee}; David C. Parkes {David C. Parkes Dblppxdavidcparkes}; Vikas Kawadia {Vikas Kawadia Dblpdixgjdb}

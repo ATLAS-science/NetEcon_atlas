@@ -1,0 +1,18 @@
+# NetEcon 2006 (1st NetEcon), held with EC 2006
+# source: https://netecon.seas.harvard.edu/NetEcon06/index06.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Jeffrey S. Chase {Jeffrey S. Chase Dblpcxjschase} [organizer]; Nick Feamster {Nick Feamster Dblpihxiea} [organizer]; Tim Roughgarden {Tim Roughgarden Dblprxtimroughgarden} [organizer]
+@session Programme | 
+Assessing the Assumptions Underlying Mechanism Design for the Internet | Steven Bauer {Steven Bauer Dblpecxffea}; Peyman Faratin {Peyman Faratin Dblpbgxgcga}; Robert Beverly {Robert Beverly Dblpbcxbibh}
+Punishment in Selfish Wireless Networks: A Game Theoretic Analysis | Dave Levin {Dave Levin Dblpadxgeci}
+Why Share in Peer-to-Peer Networks? | Lian Jian {Lian Jian Dblpjfxfaib}; Jeffrey K. MacKie-Mason {Jeffrey K. MacKie-Mason Dblpfexedaj}
+Peer-to-Peer Filesharing and the Market for Digital Information Goods | Ramon Casadesus-Masanell {Ramon Casadesus-Masanell Dblpidxhb}; Andres Hervas-Drane {Andres Hervas-Drane Dblpcixbfab}
+Improving Robustness of Peer-to-Peer Streaming with Incentives | Vinay S. Pai {Vinay S. Pai Dblpiexgfgf}; Alexander E. Mohr {Alexander E. Mohr Dblpfdxghhh}
+Dandelion: Secure Cooperative Content Distribution with Robust Incentives | Michael Sirivianos {Michael Sirivianos Dblpjcxfegd}; Xiaowei Yang {Xiaowei Yang Dblpyxxiaoweiyang}; Stanislaw Jarecki {Stanislaw Jarecki Dblpbaxgfhd}
+Rational Secret Sharing, Revisited: "I'll Tell You if You'll Tell Me" | S. Dov Gordon {S. Dov Gordon Dblphdxchdj}; Jonathan Katz {Jonathan Katz Dblpkxjonathankatz}
+Path Auction Games When an Agent Can Own Multiple Edges | Ye Du; Rahul Sami {Rahul Sami Dblpcaxcagj}; Yaoyun Shi {Yaoyun Shi Dblpafxcbfj}
+Bootstrapping the Long Tail in Peer to Peer Systems | Bernardo A. Huberman {Bernardo A. Huberman Dblpijxcihi}; Fang Wu {Fang Wu Dblpabxidgyb}
+Incentive Based Ranking Mechanisms | Rajat Bhattacharjee {Rajat Bhattacharjee Dblpjfxgehd}; Ashish Goel {Ashish Goel Dblpgxashishgoel}
+Havelaar: A Robust and Efficient Reputation System for Active Peer-to-Peer Systems | Dominik Grolimund {Dominik Grolimund Dblpaixeceh}; Luzius Meisser {Luzius Meisser Dblpgbxedib}; Stefan Schmid {Stefan Schmid Dblpfixdcijyb}; Roger Wattenhofer {Roger Wattenhofer Dblpwxrogerwattenhofer}
+Manipulability of PageRank under Sybil Strategies | Alice Cheng {Alice Cheng Dblpbfixifdc}; Eric J. Friedman {Eric J. Friedman Dblpfxericjfriedman}
